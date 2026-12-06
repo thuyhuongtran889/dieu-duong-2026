@@ -10,6 +10,13 @@ Website báo cáo tương tác, tối ưu cho máy tính và điện thoại.
 
 Nếu GitHub Pages chưa được bật: vào **Settings → Pages → Build and deployment → Source**, chọn **GitHub Actions**.
 
+
+## Bộ skill và hướng dẫn cập nhật
+
+- [Skill cập nhật báo cáo điều dưỡng](./skills/cap-nhat-bao-cao-dieu-duong/SKILL.md): quy trình chuẩn để AI đọc nguồn, đối soát, cập nhật và kiểm tra dashboard.
+- [Hướng dẫn cập nhật từng bước](./HUONG_DAN_CAP_NHAT.md): dành cho người phụ trách, gồm cách cập nhật bằng AI hoặc trực tiếp trên GitHub.
+- [Mẫu yêu cầu cập nhật](./MAU_YEU_CAU_CAP_NHAT.md): sao chép, điền kỳ báo cáo và gửi kèm các tệp nguồn.
+
 ## Nội dung
 
 - Chỉ số chất lượng chăm sóc và an toàn người bệnh.
