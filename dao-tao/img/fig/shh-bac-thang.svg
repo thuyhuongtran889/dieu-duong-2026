@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Các mức hỗ trợ hô hấp">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Các mức hỗ trợ hô hấp</text>
+<rect x="40" y="290" width="220" height="100" rx="10" fill="#8fd0ea"/>
+<rect x="280" y="210" width="220" height="180" rx="10" fill="#1aa1c9"/>
+<rect x="520" y="120" width="240" height="270" rx="10" fill="#005e98"/>
+<g font-size="20" font-weight="700" text-anchor="middle">
+<text x="150" y="325" fill="#0b3a5c">Liệu pháp oxy</text>
+<text x="390" y="245" fill="#fff">Thông khí</text><text x="390" y="270" fill="#fff">không xâm nhập</text>
+<text x="640" y="155" fill="#fff">Thông khí</text><text x="640" y="180" fill="#fff">xâm nhập</text>
+</g>
+<g font-size="16" text-anchor="middle">
+<text x="150" y="352" fill="#0b3a5c">gọng mũi, mặt nạ</text><text x="150" y="374" fill="#0b3a5c">các loại</text>
+<text x="390" y="305" fill="#fff">mặt nạ kín</text><text x="390" y="327" fill="#fff">+ máy thở</text>
+<text x="640" y="215" fill="#fff">ống nội khí quản</text><text x="640" y="237" fill="#fff">+ máy thở</text>
+</g>
+<path d="M60 268L700 96" stroke="#e0465b" stroke-width="5" marker-end="url(#a)" fill="none"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e0465b"/></marker></defs>
+<text x="190" y="200" font-size="17" fill="#c0392b" font-weight="700" transform="rotate(-15 190 200)">Mức hỗ trợ tăng dần</text>
+<rect x="40" y="402" width="720" height="38" rx="10" fill="#fff" stroke="#dde5ec"/>
+<text x="400" y="427" font-size="16" text-anchor="middle" fill="#0b3a5c">Luôn: thông đường thở · theo dõi SpO₂, nhịp thở, ý thức · lựa chọn theo chỉ định bác sĩ</text>
+</svg>

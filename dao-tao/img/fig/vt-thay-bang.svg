@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Quy trình thay băng">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Thay băng – các bước và nguyên tắc vô khuẩn</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1aa1c9"/></marker></defs>
+<g font-size="17" text-anchor="middle" fill="#0b3a5c">
+<rect x="30" y="80" width="170" height="80" rx="14" fill="#fff" stroke="#1aa1c9" stroke-width="3"/><text x="115" y="114" font-weight="700">1. Chuẩn bị</text><text x="115" y="140">người bệnh</text>
+<rect x="225" y="80" width="170" height="80" rx="14" fill="#fff" stroke="#1aa1c9" stroke-width="3"/><text x="310" y="114" font-weight="700">2. Chuẩn bị</text><text x="310" y="140">dụng cụ vô khuẩn</text>
+<rect x="420" y="80" width="170" height="80" rx="14" fill="#fff" stroke="#1aa1c9" stroke-width="3"/><text x="505" y="114" font-weight="700">3. Thực hiện</text><text x="505" y="140">chăm sóc</text>
+<rect x="615" y="80" width="160" height="80" rx="14" fill="#fff" stroke="#1aa1c9" stroke-width="3"/><text x="695" y="114" font-weight="700">4. Đánh giá</text><text x="695" y="140">và ghi chép</text>
+</g>
+<g stroke="#1aa1c9" stroke-width="4" marker-end="url(#a)"><path d="M200 120h20M395 120h20M590 120h20"/></g>
+<rect x="30" y="185" width="745" height="240" rx="16" fill="#fff" stroke="#dde5ec"/>
+<text x="55" y="220" font-size="20" font-weight="700" fill="#005e98">Nguyên tắc</text>
+<g font-size="18" fill="#0b3a5c">
+<text x="55" y="258">• Vệ sinh tay; dụng cụ vô khuẩn</text>
+<text x="55" y="292">• Thao tác nhẹ nhàng</text>
+<text x="55" y="326">• Che phủ phù hợp</text>
+<text x="55" y="360">• Quan sát dịch tiết, mô nền,</text><text x="72" y="384">dấu hiệu nhiễm khuẩn</text>
+</g>
+<g transform="translate(470 300)">
+<ellipse cx="-60" cy="0" rx="62" ry="40" fill="#bfe6c9" stroke="#2e9e5b" stroke-width="3"/><text x="-60" y="7" font-size="18" text-anchor="middle" font-weight="700" fill="#1d6b3c">Sạch</text>
+<ellipse cx="180" cy="0" rx="62" ry="40" fill="#f6d2a8" stroke="#a35f00" stroke-width="3"/><text x="180" y="7" font-size="18" text-anchor="middle" font-weight="700" fill="#7a4700">Bẩn</text>
+<path d="M8 0h100" stroke="#0b3a5c" stroke-width="5"/><path d="M104 -12l18 12-18 12z" fill="#0b3a5c"/>
+<text x="60" y="-60" font-size="19" text-anchor="middle" font-weight="800" fill="#0b3a5c">Sạch trước – bẩn sau</text>
+<text x="60" y="78" font-size="15" text-anchor="middle" fill="#5b6876">không đi ngược từ vùng bẩn về vùng sạch</text>
+</g>
+</svg>

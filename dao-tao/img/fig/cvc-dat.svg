@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Các bước đặt catheter tĩnh mạch ngoại vi">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Đặt catheter tĩnh mạch ngoại vi – 8 bước</text>
+<g font-size="17" fill="#0b3a5c">
+<g transform="translate(30 80)"><rect width="175" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">1</text><text x="16" y="70">Chuẩn bị</text><text x="16" y="92">dụng cụ</text></g>
+<g transform="translate(220 80)"><rect width="175" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">2</text><text x="16" y="70">Vệ sinh tay</text></g>
+<g transform="translate(410 80)"><rect width="175" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">3</text><text x="16" y="70">Sát khuẩn da</text><text x="16" y="92" font-weight="700" fill="#c0392b">và để khô</text></g>
+<g transform="translate(600 80)"><rect width="170" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">4</text><text x="16" y="70">Đặt catheter</text></g>
+<g transform="translate(600 205)"><rect width="170" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">5</text><text x="16" y="70">Kết nối</text></g>
+<g transform="translate(410 205)"><rect width="175" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">6</text><text x="16" y="70">Thông tráng</text></g>
+<g transform="translate(220 205)"><rect width="175" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">7</text><text x="16" y="70">Cố định</text></g>
+<g transform="translate(30 205)"><rect width="175" height="100" rx="14" fill="#fff" stroke="#1c8ccf" stroke-width="3"/><circle cx="26" cy="26" r="16" fill="#1c8ccf"/><text x="26" y="32" text-anchor="middle" fill="#fff" font-weight="800">8</text><text x="16" y="70">Ghi ngày, giờ</text><text x="16" y="92">đặt</text></g>
+</g>
+<g stroke="#9cc3df" stroke-width="4" fill="none"><path d="M205 130h15M395 130h15M585 130h15M685 180v25M600 255h-15M410 255h-15M220 255h-15"/></g>
+<rect x="30" y="325" width="740" height="105" rx="14" fill="#e8f3fb"/>
+<text x="50" y="360" font-size="19" font-weight="700" fill="#005e98">Trước khi đặt</text>
+<text x="50" y="390" font-size="18" fill="#0b3a5c">• Chọn vị trí và đánh giá tĩnh mạch, yếu tố nguy cơ của người bệnh</text>
+<text x="50" y="416" font-size="18" fill="#0b3a5c">• Chọn catheter nhỏ nhất phù hợp với lòng mạch và liệu pháp dự kiến</text>
+</svg>

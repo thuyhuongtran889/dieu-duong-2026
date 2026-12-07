@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Ba thể suy hô hấp theo khí máu động mạch">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Ba thể suy hô hấp – phân biệt bằng khí máu động mạch</text>
+<g font-size="20" text-anchor="middle">
+<rect x="30" y="80" width="232" height="270" rx="16" fill="#fff" stroke="#1aa1c9" stroke-width="3"/>
+<rect x="30" y="80" width="232" height="60" rx="16" fill="#1aa1c9"/><rect x="30" y="120" width="232" height="20" fill="#1aa1c9"/>
+<text x="146" y="118" fill="#fff" font-weight="700" font-size="22">Giảm oxy máu</text>
+<text x="146" y="190" font-size="30" font-weight="800" fill="#0b3a5c">PaO₂ ↓</text>
+<text x="146" y="230" fill="#5b6876">PaCO₂ bình thường</text><text x="146" y="256" fill="#5b6876">hoặc giảm</text>
+<text x="146" y="312" fill="#005e98" font-weight="700">Rối loạn oxy hóa</text>
+<rect x="284" y="80" width="232" height="270" rx="16" fill="#fff" stroke="#e08a1a" stroke-width="3"/>
+<rect x="284" y="80" width="232" height="60" rx="16" fill="#e08a1a"/><rect x="284" y="120" width="232" height="20" fill="#e08a1a"/>
+<text x="400" y="118" fill="#fff" font-weight="700" font-size="22">Tăng CO₂ máu</text>
+<text x="400" y="190" font-size="30" font-weight="800" fill="#0b3a5c">PaCO₂ ↑</text>
+<text x="400" y="230" fill="#5b6876">thường kèm</text><text x="400" y="256" fill="#5b6876">PaO₂ giảm</text>
+<text x="400" y="312" fill="#a35f00" font-weight="700">Rối loạn thông khí</text>
+<rect x="538" y="80" width="232" height="270" rx="16" fill="#fff" stroke="#7a4fb5" stroke-width="3"/>
+<rect x="538" y="80" width="232" height="60" rx="16" fill="#7a4fb5"/><rect x="538" y="120" width="232" height="20" fill="#7a4fb5"/>
+<text x="654" y="118" fill="#fff" font-weight="700" font-size="22">Thể hỗn hợp</text>
+<text x="654" y="190" font-size="30" font-weight="800" fill="#0b3a5c">PaO₂ ↓</text>
+<text x="654" y="230" font-size="30" font-weight="800" fill="#0b3a5c">PaCO₂ ↑</text>
+<text x="654" y="312" fill="#5a3591" font-weight="700">Cả hai rối loạn</text>
+</g>
+<rect x="30" y="372" width="740" height="56" rx="12" fill="#e8f3fb"/>
+<text x="400" y="407" font-size="19" text-anchor="middle" fill="#0b3a5c">Khí máu động mạch là căn cứ xác định · ngưỡng chẩn đoán theo phác đồ bệnh viện</text>
+</svg>

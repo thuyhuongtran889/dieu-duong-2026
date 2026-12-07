@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Ép tim chất lượng cao ở người lớn">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Ép tim chất lượng cao – người lớn</text>
+<g transform="translate(170 245)">
+<ellipse cx="0" cy="60" rx="140" ry="55" fill="#f2d3bd"/>
+<rect x="-34" y="-150" width="68" height="120" rx="20" fill="#005e98"/>
+<rect x="-55" y="-40" width="110" height="34" rx="14" fill="#0b3a5c"/>
+<path d="M0 10v40" stroke="#e0465b" stroke-width="6"/><path d="M-12 40l12 18 12-18z" fill="#e0465b"/>
+<text x="0" y="150" font-size="17" text-anchor="middle" fill="#0b3a5c">Gốc bàn tay ở nửa dưới xương ức,</text>
+<text x="0" y="172" font-size="17" text-anchor="middle" fill="#0b3a5c">khuỷu tay thẳng</text>
+</g>
+<g font-size="18">
+<rect x="360" y="78" width="200" height="110" rx="14" fill="#fff" stroke="#005e98" stroke-width="3"/>
+<text x="460" y="118" text-anchor="middle" fill="#5b6876">Tần số</text><text x="460" y="155" text-anchor="middle" font-size="28" font-weight="800" fill="#005e98">100–120</text><text x="460" y="178" text-anchor="middle" fill="#5b6876">lần/phút</text>
+<rect x="575" y="78" width="200" height="110" rx="14" fill="#fff" stroke="#005e98" stroke-width="3"/>
+<text x="675" y="118" text-anchor="middle" fill="#5b6876">Độ sâu</text><text x="675" y="155" text-anchor="middle" font-size="28" font-weight="800" fill="#005e98">≈ 5 cm</text><text x="675" y="178" text-anchor="middle" fill="#5b6876">≈ 1/3 lồng ngực</text>
+<rect x="360" y="202" width="200" height="96" rx="14" fill="#fff" stroke="#005e98" stroke-width="3"/>
+<text x="460" y="242" text-anchor="middle" font-weight="700" fill="#0b3a5c">Lồng ngực nảy</text><text x="460" y="268" text-anchor="middle" font-weight="700" fill="#0b3a5c">lên hoàn toàn</text>
+<rect x="575" y="202" width="200" height="96" rx="14" fill="#fff" stroke="#005e98" stroke-width="3"/>
+<text x="675" y="242" text-anchor="middle" font-weight="700" fill="#0b3a5c">Hạn chế</text><text x="675" y="268" text-anchor="middle" font-weight="700" fill="#0b3a5c">gián đoạn ép tim</text>
+<rect x="360" y="312" width="415" height="58" rx="14" fill="#005e98"/>
+<text x="568" y="348" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">Trình tự C → A → B</text>
+<rect x="360" y="380" width="415" height="50" rx="14" fill="#e8f3fb"/>
+<text x="568" y="412" text-anchor="middle" fill="#0b3a5c"><tspan font-weight="800">30 : 2</tspan> khi chưa có đường thở hỗ trợ</text>
+</g>
+</svg>

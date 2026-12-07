@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Đánh giá mất nước và phác đồ A B C">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Đánh giá mất nước → chọn phác đồ (QĐ 4121/QĐ-BYT)</text>
+<g font-size="16" fill="#0b3a5c">
+<g transform="translate(30 75)"><rect width="235" height="290" rx="16" fill="#fff" stroke="#2e9e5b" stroke-width="3"/><rect width="235" height="54" rx="16" fill="#2e9e5b"/><rect y="34" width="235" height="20" fill="#2e9e5b"/><text x="118" y="35" text-anchor="middle" fill="#fff" font-weight="700" font-size="19">Không mất nước</text>
+<text x="16" y="92">Không đủ dấu hiệu</text><text x="16" y="114">để phân loại</text><text x="16" y="136">có mất nước</text></g>
+<g transform="translate(282 75)"><rect width="235" height="290" rx="16" fill="#fff" stroke="#e08a1a" stroke-width="3"/><rect width="235" height="54" rx="16" fill="#e08a1a"/><rect y="34" width="235" height="20" fill="#e08a1a"/><text x="118" y="35" text-anchor="middle" fill="#fff" font-weight="700" font-size="19">Có mất nước</text>
+<text x="16" y="86" font-weight="700">≥ 2 dấu hiệu:</text><text x="16" y="112">• Vật vã, kích thích</text><text x="16" y="136">• Mắt trũng</text><text x="16" y="160">• Uống háo hức, khát</text><text x="16" y="184">• Nếp véo da mất chậm</text></g>
+<g transform="translate(535 75)"><rect width="235" height="290" rx="16" fill="#fff" stroke="#c0392b" stroke-width="3"/><rect width="235" height="54" rx="16" fill="#c0392b"/><rect y="34" width="235" height="20" fill="#c0392b"/><text x="118" y="35" text-anchor="middle" fill="#fff" font-weight="700" font-size="19">Mất nước nặng</text>
+<text x="16" y="86" font-weight="700">≥ 2 dấu hiệu:</text><text x="16" y="112">• Li bì, khó đánh thức</text><text x="16" y="136">• Mắt trũng</text><text x="16" y="160">• Không uống được /</text><text x="30" y="182">uống kém</text><text x="16" y="206">• Nếp véo da mất rất</text><text x="30" y="228">chậm (&gt; 2 giây)</text></g>
+</g>
+<g text-anchor="middle" font-size="20" font-weight="800" fill="#fff">
+<rect x="60" y="300" width="175" height="48" rx="24" fill="#2e9e5b"/><text x="147" y="331">Phác đồ A</text>
+<rect x="312" y="300" width="175" height="48" rx="24" fill="#e08a1a"/><text x="400" y="331">Phác đồ B</text>
+<rect x="565" y="300" width="175" height="48" rx="24" fill="#c0392b"/><text x="652" y="331">Phác đồ C</text>
+</g>
+<rect x="30" y="382" width="740" height="50" rx="12" fill="#e8f3fb"/>
+<text x="400" y="413" font-size="17" text-anchor="middle" fill="#0b3a5c">Theo dõi thêm: số lần đi ngoài, nôn, nước tiểu, cân nặng, dấu hiệu sinh tồn</text>
+</svg>

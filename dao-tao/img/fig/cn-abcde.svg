@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Tiếp cận ABCDE">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Tiếp cận người bệnh nguy kịch theo ABCDE</text>
+<g text-anchor="middle">
+<g transform="translate(30 80)"><rect width="140" height="230" rx="16" fill="#c0392b"/><text x="70" y="70" font-size="54" font-weight="800" fill="#fff">A</text><text x="70" y="120" font-size="19" font-weight="700" fill="#fff">Đường thở</text><text x="70" y="160" font-size="15" fill="#fff">thông thoáng?</text><text x="70" y="182" font-size="15" fill="#fff">tắc nghẽn?</text></g>
+<g transform="translate(183 80)"><rect width="140" height="230" rx="16" fill="#e08a1a"/><text x="70" y="70" font-size="54" font-weight="800" fill="#fff">B</text><text x="70" y="120" font-size="19" font-weight="700" fill="#fff">Hô hấp</text><text x="70" y="160" font-size="15" fill="#fff">nhịp thở, SpO₂</text><text x="70" y="182" font-size="15" fill="#fff">công thở</text></g>
+<g transform="translate(336 80)"><rect width="140" height="230" rx="16" fill="#d4a017"/><text x="70" y="70" font-size="54" font-weight="800" fill="#fff">C</text><text x="70" y="120" font-size="19" font-weight="700" fill="#fff">Tuần hoàn</text><text x="70" y="160" font-size="15" fill="#fff">mạch, huyết áp</text><text x="70" y="182" font-size="15" fill="#fff">da, nước tiểu</text></g>
+<g transform="translate(489 80)"><rect width="140" height="230" rx="16" fill="#2e9e5b"/><text x="70" y="70" font-size="54" font-weight="800" fill="#fff">D</text><text x="70" y="120" font-size="19" font-weight="700" fill="#fff">Thần kinh</text><text x="70" y="160" font-size="15" fill="#fff">ý thức</text><text x="70" y="182" font-size="15" fill="#fff">đường huyết</text></g>
+<g transform="translate(642 80)"><rect width="130" height="230" rx="16" fill="#005e98"/><text x="65" y="70" font-size="54" font-weight="800" fill="#fff">E</text><text x="65" y="120" font-size="19" font-weight="700" fill="#fff">Bộc lộ</text><text x="65" y="160" font-size="15" fill="#fff">toàn thân</text><text x="65" y="182" font-size="15" fill="#fff">nhiệt độ</text></g>
+</g>
+<rect x="30" y="330" width="742" height="96" rx="14" fill="#fff" stroke="#dde5ec"/>
+<text x="400" y="368" font-size="19" text-anchor="middle" fill="#0b3a5c" font-weight="700">Xử trí ngay vấn đề đe dọa tính mạng ở từng bước trước khi chuyển bước sau</text>
+<text x="400" y="402" font-size="17" text-anchor="middle" fill="#5b6876">Xu hướng xấu đi = báo cáo ngay theo quy trình báo động nội viện</text>
+</svg>

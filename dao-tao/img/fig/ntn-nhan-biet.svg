@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Nhận biết ngừng tuần hoàn">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Nhận biết ngừng tuần hoàn – 3 dấu hiệu</text>
+<g text-anchor="middle">
+<circle cx="140" cy="160" r="62" fill="#fff" stroke="#005e98" stroke-width="4"/>
+<circle cx="140" cy="145" r="22" fill="#005e98"/><path d="M128 140l8 8M136 140l-8 8M144 140l8 8M152 140l-8 8" stroke="#fff" stroke-width="3"/><path d="M105 195c5-20 65-20 70 0" fill="#005e98"/>
+<text x="140" y="262" font-size="20" font-weight="700" fill="#0b3a5c">Mất ý thức</text><text x="140" y="288" font-size="18" fill="#5b6876">đột ngột</text>
+<circle cx="400" cy="160" r="62" fill="#fff" stroke="#005e98" stroke-width="4"/>
+<path d="M378 125c-30 10-35 70-5 75 18 3 22-30 22-75zM422 125c30 10 35 70 5 75-18 3-22-30-22-75z" fill="#005e98"/><path d="M360 220L440 100" stroke="#e0465b" stroke-width="7"/>
+<text x="400" y="262" font-size="20" font-weight="700" fill="#0b3a5c">Ngừng thở</text><text x="400" y="288" font-size="18" fill="#5b6876">không thấy thở</text>
+<circle cx="660" cy="160" r="62" fill="#fff" stroke="#005e98" stroke-width="4"/>
+<path d="M610 165h25l10-25 15 50 12-30h28" stroke="#005e98" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M620 220L700 100" stroke="#e0465b" stroke-width="7"/>
+<text x="660" y="262" font-size="20" font-weight="700" fill="#0b3a5c">Mất mạch</text><text x="660" y="288" font-size="18" fill="#5b6876">mạch cảnh / mạch bẹn</text>
+</g>
+<path d="M400 305v28" stroke="#e0465b" stroke-width="6"/><path d="M386 328l14 18 14-18z" fill="#e0465b"/>
+<rect x="110" y="352" width="580" height="72" rx="14" fill="#e0465b"/>
+<text x="400" y="384" font-size="22" font-weight="800" fill="#fff" text-anchor="middle">GỌI HỖ TRỢ – KÍCH HOẠT HỆ THỐNG CẤP CỨU</text>
+<text x="400" y="411" font-size="18" fill="#fff" text-anchor="middle">và bắt đầu hồi sinh tim phổi ngay, không chờ đủ dữ kiện</text>
+</svg>

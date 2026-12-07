@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Theo dõi vị trí đặt catheter">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Theo dõi vị trí catheter: Nhìn – Sờ – So sánh</text>
+<path d="M30 300c80-40 200-60 330-50 60 5 90 20 100 45-10 25-40 40-100 45-130 10-250-5-330-40z" fill="#f2d3bd"/>
+<ellipse cx="270" cy="275" rx="62" ry="36" fill="#ffb3a7" opacity=".7"/>
+<rect x="225" y="260" width="90" height="30" rx="6" fill="#fff" stroke="#9cc3df" stroke-width="2" opacity=".9"/>
+<path d="M245 275h60" stroke="#1c8ccf" stroke-width="6"/><rect x="300" y="266" width="30" height="18" rx="4" fill="#1c8ccf"/>
+<text x="270" y="345" font-size="15" text-anchor="middle" fill="#5b6876">vị trí đặt</text>
+<g font-size="18" fill="#0b3a5c">
+<rect x="500" y="80" width="270" height="250" rx="14" fill="#fff" stroke="#c0392b" stroke-width="3"/>
+<text x="520" y="112" font-weight="700" fill="#c0392b" font-size="19">Dấu hiệu cần báo cáo</text>
+<text x="520" y="148">• Đau</text><text x="640" y="148">• Đỏ</text>
+<text x="520" y="180">• Nóng</text><text x="640" y="180">• Sưng</text>
+<text x="520" y="212">• Rò rỉ quanh chân kim</text>
+<text x="520" y="244">• Chảy chậm hoặc tắc</text>
+<text x="520" y="276">• Băng ướt, bẩn, bong</text>
+<text x="520" y="308" fill="#5b6876" font-size="16">(gợi ý viêm tĩnh mạch / tắc)</text>
+</g>
+<g font-size="17" text-anchor="middle">
+<rect x="40" y="90" width="120" height="44" rx="22" fill="#005e98"/><text x="100" y="118" fill="#fff" font-weight="700">👁 Nhìn</text>
+<rect x="180" y="90" width="120" height="44" rx="22" fill="#005e98"/><text x="240" y="118" fill="#fff" font-weight="700">✋ Sờ</text>
+<rect x="320" y="90" width="150" height="44" rx="22" fill="#005e98"/><text x="395" y="118" fill="#fff" font-weight="700">⇄ So sánh</text>
+</g>
+<text x="40" y="170" font-size="16" fill="#5b6876">Tần suất theo nhóm người bệnh và mức nguy cơ</text>
+<rect x="30" y="365" width="740" height="62" rx="14" fill="#e8f3fb"/>
+<text x="400" y="403" font-size="18" text-anchor="middle" fill="#0b3a5c">Rút catheter khi <tspan font-weight="700">không còn chỉ định</tspan> hoặc có biến chứng – theo quy trình</text>
+</svg>

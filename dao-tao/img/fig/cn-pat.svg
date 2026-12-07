@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Arial,Helvetica,sans-serif" role="img" aria-label="Tam giác đánh giá nhi khoa PAT">
+<rect width="800" height="450" rx="18" fill="#f5f9fc"/>
+<text x="30" y="48" font-size="26" font-weight="700" fill="#0b3a5c">Tam giác đánh giá nhi khoa (PAT) – 30–60 giây, từ xa</text>
+<path d="M400 85L640 385H160z" fill="#e8f3fb" stroke="#005e98" stroke-width="6" stroke-linejoin="round"/>
+<g transform="translate(400 280)"><circle cx="0" cy="-30" r="34" fill="#fff" stroke="#005e98" stroke-width="3"/><circle cx="-11" cy="-34" r="4" fill="#005e98"/><circle cx="11" cy="-34" r="4" fill="#005e98"/><path d="M-12-18c8 7 16 7 24 0" stroke="#005e98" stroke-width="3" fill="none"/><path d="M-45 40c0-30 20-42 45-42s45 12 45 42z" fill="#fff" stroke="#005e98" stroke-width="3"/></g>
+<g font-size="17" fill="#0b3a5c">
+<rect x="290" y="60" width="220" height="40" rx="20" fill="#005e98"/><text x="400" y="87" text-anchor="middle" fill="#fff" font-weight="700" font-size="19">Vẻ ngoài</text>
+<text x="530" y="120">trương lực, tương tác,</text><text x="530" y="143">dỗ dành được, ánh nhìn,</text><text x="530" y="166">lời nói / tiếng khóc</text>
+<rect x="40" y="365" width="230" height="40" rx="20" fill="#1aa1c9"/><text x="155" y="392" text-anchor="middle" fill="#fff" font-weight="700" font-size="19">Công thở</text>
+<text x="40" y="250">tiếng thở bất thường,</text><text x="40" y="273">rút lõm lồng ngực,</text><text x="40" y="296">phập phồng cánh mũi,</text><text x="40" y="319">tư thế bất thường</text>
+<rect x="530" y="365" width="230" height="40" rx="20" fill="#e0465b"/><text x="645" y="392" text-anchor="middle" fill="#fff" font-weight="700" font-size="19">Tuần hoàn da</text>
+<text x="600" y="270">da tái,</text><text x="600" y="293">nổi vân tím,</text><text x="600" y="316">tím tái</text>
+</g>
+<text x="400" y="433" font-size="17" text-anchor="middle" fill="#c0392b" font-weight="700">Bất thường ở bất kỳ cạnh nào → đánh giá ABCDE và báo bác sĩ</text>
+</svg>
