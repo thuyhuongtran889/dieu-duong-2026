@@ -62,3 +62,20 @@
 @media(max-width:900px){.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.hub-grid,.ls-cards,.steps{grid-template-columns:1fr}.hub-me{grid-template-columns:auto minmax(0,1fr)}.hub-me>.actions{grid-column:1/-1}.ls-head{grid-template-columns:1fr}.ls-quiz{flex-direction:column;align-items:flex-start}}
 @media(max-width:980px){.hub-tabs{top:60px}.ls-progress{top:62px}}
+/* Quản lý kết quả: một nút chính, cài đặt trong hộp thoại, công cụ phụ trong menu */
+.adm-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.adm-tools{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.adm-menu{position:relative}
+.adm-menu summary{list-style:none;cursor:pointer}.adm-menu summary::-webkit-details-marker{display:none}
+.adm-pop{position:absolute;right:0;top:calc(100% + 6px);z-index:20;min-width:240px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(11,58,92,.16);padding:6px;display:flex;flex-direction:column}
+.adm-pop a,.adm-pop button{font:inherit;font-size:14px;text-align:left;padding:10px 12px;border-radius:8px;background:none;border:0;color:var(--ink);text-decoration:none;cursor:pointer;min-height:auto}
+.adm-pop a:hover,.adm-pop button:hover{background:var(--brand-t,#e8f3fb)}
+.adm-export{margin:16px 0;padding:16px;border-radius:12px;background:#f4fbf7;border:1px solid #cfe9db}
+.adm-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.adm-row .field{flex:1;min-width:220px;margin:0;background:#fff}
+.adm-row .xbtn{padding:12px 18px;font-weight:700}
+.adm-det{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.adm-det summary{cursor:pointer;font-weight:650}
+.adm-dlg{border:0;border-radius:16px;padding:22px;width:min(460px,92vw);box-shadow:0 20px 50px rgba(11,58,92,.3)}
+.adm-dlg::backdrop{background:rgba(11,58,92,.45)}
+@media(max-width:620px){.adm-tools{width:100%;position:relative}.adm-menu{position:static}.adm-pop{left:0;right:0}.adm-row .xbtn{width:100%;justify-content:center}}
