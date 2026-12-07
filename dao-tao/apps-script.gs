@@ -23,14 +23,37 @@ function iso_(v){
   return isNaN(d) ? String(v) : d.toISOString();
 }
 
+// Bài nộp trùng: cùng mã lượt, hoặc cùng học viên + chuyên đề + đáp án trong vòng 2 phút (bấm "Nộp bài" nhiều lần).
+const DUP_WINDOW_MS = 2 * 60 * 1000;
+function dupKey_(courseId, name, dept, answersRaw){
+  return [courseId, String(name).trim().toLowerCase(), String(dept).trim().toLowerCase(), answersRaw].join('|');
+}
+
 function readRows_(){
   const sh = getSheet_();
   const last = sh.getLastRow();
   if (last < 2) return [];
+  const ids = {}, lastSeen = {};
   return sh.getRange(2, 1, last - 1, HEADERS.length).getValues().map(r => ({
     timestamp: iso_(r[0]), id: r[1], courseId: r[2], courseTitle: r[3], name: r[4], department: r[5],
     employeeCode: r[6], score: Number(r[7]), total: Number(r[8]) || 10, percent: Number(r[9]), answersRaw: r[10]
-  }));
+  })).filter(r => {
+    if (r.id && ids[r.id]) return false;
+    const k = dupKey_(r.courseId, r.name, r.department, r.answersRaw), t = new Date(r.timestamp).getTime();
+    if (lastSeen[k] !== undefined && Math.abs(t - lastSeen[k]) < DUP_WINDOW_MS) return false;
+    if (r.id) ids[r.id] = true;
+    lastSeen[k] = t;
+    return true;
+  });
+}
+
+function isDuplicate_(sh, id, key){
+  const last = sh.getLastRow();
+  if (last < 2) return false;
+  const start = Math.max(2, last - 299), now = Date.now();
+  return sh.getRange(start, 1, last - start + 1, HEADERS.length).getValues().some(r =>
+    (id && r[1] === id) ||
+    (dupKey_(r[2], r[4], r[5], r[10]) === key && Math.abs(now - new Date(r[0]).getTime()) < DUP_WINDOW_MS));
 }
 
 function out_(obj, cb){
@@ -48,12 +71,15 @@ function doPost(e){
     const d = JSON.parse((e.postData && e.postData.contents) || '{}');
     if (!d.name || !d.department || !d.courseId || typeof d.score !== 'number') throw new Error('Thiếu dữ liệu bắt buộc');
     const clip = (s, n) => String(s || '').slice(0, n);
-    lock.waitLock(20000); // nhiều học viên nộp cùng lúc
-    getSheet_().appendRow([
+    const answersRaw = JSON.stringify((d.answers || []).map(a => ({ s: a.selected, c: a.correct })));
+    const row = [
       new Date(), clip(d.id, 64), clip(d.courseId, 64), clip(d.courseTitle, 200), clip(d.name, 120), clip(d.department, 120),
-      clip(d.employeeCode, 40), d.score, d.total || 10, d.percent || d.score * 10,
-      JSON.stringify((d.answers || []).map(a => ({ s: a.selected, c: a.correct })))
-    ]);
+      clip(d.employeeCode, 40), d.score, d.total || 10, d.percent || d.score * 10, answersRaw
+    ];
+    lock.waitLock(20000); // nhiều học viên nộp cùng lúc
+    const sh = getSheet_();
+    if (isDuplicate_(sh, row[1], dupKey_(row[2], row[4], row[5], answersRaw))) return out_({ ok: true, duplicate: true });
+    sh.appendRow(row);
     return out_({ ok: true });
   } catch (err) {
     return out_({ ok: false, error: String(err) });

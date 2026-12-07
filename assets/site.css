@@ -1,0 +1,52 @@
+/* Giao diện chung – theo tông màu website Bệnh viện Đa khoa Đống Đa (đỏ, trắng, xám) */
+:root{--ink:#212121;--teal:#c8102e;--brand:#f70d28;--brand-d:#c8102e;--blue:#2b7bd0;--bg:#f5f5f5;--muted:#5f6368;--line:#e3e3e3;--white:#fff}
+body{font-family:"Helvetica Neue",Helvetica,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--brand-d)}
+
+/* ---- Thanh đầu trang chung ---- */
+.bv-top{background:#212121;color:#f5f5f5;font-size:12px}
+.bv-top .bv-in{display:flex;justify-content:space-between;gap:12px;padding:6px 22px}
+.bv-top a{color:#f5f5f5;text-decoration:none;opacity:.85}.bv-top a:hover{opacity:1;text-decoration:underline}
+.bv-in{max-width:1120px;margin:auto}
+.bv-head{background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 6px rgba(0,0,0,.05);position:sticky;top:0;z-index:50}
+.bv-head .bv-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 22px}
+.bv-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-width:0}
+.bv-mark{flex:none;width:40px;height:40px;border-radius:9px;background:var(--brand);display:grid;place-items:center}
+.bv-name{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.bv-name b{color:var(--brand-d);font-size:15px;letter-spacing:.02em;white-space:nowrap}
+.bv-name span{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bv-menu{display:flex;align-items:center;gap:2px;margin:0;padding:0;list-style:none}
+.bv-menu a{display:block;padding:10px 11px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;border-bottom:3px solid transparent;white-space:nowrap}
+.bv-menu a:hover{color:var(--brand-d)}
+.bv-menu a[aria-current=page]{color:var(--brand-d);border-bottom-color:var(--brand)}
+.bv-menu a:focus-visible,.bv-toggle:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.bv-toggle{display:none;flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);cursor:pointer;padding:0;align-items:center;justify-content:center}
+@media(max-width:980px){
+  .bv-toggle{display:inline-flex}
+  .bv-menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);box-shadow:0 8px 16px rgba(0,0,0,.08);padding:6px 12px 10px}
+  .bv-head.open .bv-menu{display:flex}
+  .bv-menu a{border-bottom:1px solid var(--line);border-left:4px solid transparent;padding:13px 12px}
+  .bv-menu a[aria-current=page]{border-bottom-color:var(--line);border-left-color:var(--brand);background:#fff4f5}
+  .bv-head .bv-in{position:relative;padding:8px 14px}
+  .bv-top .bv-in{padding:6px 14px}.bv-top .bv-r{display:none}
+}
+@media(max-width:420px){.bv-name span{display:none}}
+
+/* ---- Đồng bộ giao diện nội dung các trang ---- */
+.site-nav{display:none!important}
+main>header{background:#fff!important;color:var(--ink)!important;border:1px solid var(--line);border-left:6px solid var(--brand);border-bottom-width:1px;border-radius:12px;padding:22px 24px!important;margin-top:4px}
+main>header small{color:var(--brand-d)!important;opacity:1!important;font-weight:700;letter-spacing:.06em}
+main>header h1{color:var(--ink)}
+main>section[style*="linear-gradient"],.hero{background:#fff!important;border:1px solid var(--line)!important;border-left:5px solid var(--blue)!important}
+a[style*="#087e88"]{background:var(--brand-d)!important}
+.tag,.pill{background:#fdecee!important;color:#b00d24!important}
+.btn,button{border-radius:8px}
+.btn.alt,button.alt{border-color:#cfcfcf}
+.bar,.progress span,.bars i{background:var(--blue)}
+.bars i.low,.qrow .progress span.low{background:#d9a441}
+.option.selected{border:2px solid var(--blue)!important;background:#eef5fc!important}
+.lesson{border-left-color:var(--brand)!important;background:#fafafa!important}
+.nav a{border-color:var(--line)}
+nav[aria-label="Các phần báo cáo"] button[aria-selected=true]{background:var(--brand-d);border-color:var(--brand-d)}
+@media(max-width:980px){nav[aria-label="Các phần báo cáo"]{top:61px!important}}
+@media print{.bv-top,.bv-head{display:none!important}}
