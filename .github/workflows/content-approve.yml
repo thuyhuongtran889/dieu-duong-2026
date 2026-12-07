@@ -5,7 +5,6 @@ on:
     types: [edited]
 permissions:
   contents: write
-  pages: write
 concurrency:
   group: content-data
   cancel-in-progress: false
@@ -28,8 +27,4 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "content: apply approvals from issue #${{ github.event.issue.number }}"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
-      - name: Rebuild GitHub Pages
-        continue-on-error: true
-        run: gh api -X POST repos/${{ github.repository }}/pages/builds
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+# GitHub Pages (nguồn: nhánh main) tự build lại sau mỗi lần push, kể cả push của bot.
