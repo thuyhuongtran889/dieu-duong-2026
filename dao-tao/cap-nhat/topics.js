@@ -31,7 +31,7 @@ function V(id,title,by,note){return {id:id,title:title,by:by,note:note||''}}
 var T=[
 /* ===================== 1. HỒI SỨC CẤP CỨU ===================== */
 {id:'hoi-suc-cap-cuu',title:'Hồi sức cấp cứu',short:'Ngừng tuần hoàn, suy hô hấp cấp, phản vệ và chăm sóc sau cấp cứu.',
- img:'https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1000&q=80',
+ img:'img/cn-hoi-suc-cap-cuu.svg',
  objectives:['Nhận biết sớm người bệnh nguy kịch theo ABCDE và kích hoạt hỗ trợ đúng lúc','Thực hiện hồi sinh tim phổi chất lượng cao và phối hợp nhóm','Nhận định, theo dõi và chăm sóc người bệnh suy hô hấp cấp','Nhận diện, phân độ và xử trí ban đầu phản vệ theo Thông tư 51/2017/TT-BYT','Chăm sóc sau hồi sức, ghi chép và bàn giao an toàn (SBAR)'],
  sections:[
   {h:'Nhận biết sớm người bệnh nguy kịch',b:['Tiếp cận theo trình tự ABCDE: Đường thở (A) – Hô hấp (B) – Tuần hoàn (C) – Thần kinh/ý thức (D) – Bộc lộ, toàn thân (E); xử trí ngay vấn đề đe dọa tính mạng ở từng bước trước khi chuyển bước sau.','Dấu hiệu cảnh báo: thay đổi ý thức, thở nhanh hoặc chậm bất thường, SpO₂ giảm, mạch nhanh/chậm, huyết áp tụt, da lạnh ẩm, nổi vân tím, tiểu ít.','Xu hướng xấu đi quan trọng hơn một chỉ số đơn lẻ: so sánh với lần đo trước, báo bác sĩ ngay khi có thay đổi, không chờ đủ dữ kiện.','Gọi hỗ trợ theo quy trình báo động nội viện của bệnh viện; ghi nhận thời điểm phát hiện và thời điểm báo cáo.','Văn bản mới tham khảo: Quyết định 79/QĐ-BYT (2026) về chỉ định nhập viện người bệnh tình trạng cấp cứu.'],key:'Bất thường + xu hướng xấu đi = báo cáo ngay theo quy trình báo động.'},
@@ -65,7 +65,7 @@ var T=[
 
 /* ===================== 2. NHI KHOA ===================== */
 {id:'nhi-khoa',title:'Nhi khoa',short:'Đánh giá trẻ bệnh, dấu hiệu nguy hiểm, an toàn thuốc theo cân nặng, giảm đau và chăm sóc lấy gia đình làm trung tâm.',
- img:'https://images.unsplash.com/photo-1632053002928-1919b9b6f2b8?auto=format&fit=crop&w=1000&q=80',
+ img:'img/cn-nhi-khoa.svg',
  objectives:['Đánh giá nhanh trẻ bệnh bằng tam giác đánh giá nhi khoa (PAT) và ABCDE','Nhận biết dấu hiệu nguy hiểm toàn thân và ngưỡng thở nhanh theo tuổi','Thực hiện dùng thuốc an toàn theo cân nặng','Đánh giá và kiểm soát đau ở trẻ bằng thang điểm phù hợp lứa tuổi','Phòng ngừa nhiễm khuẩn và giáo dục gia đình'],
  sections:[
   {h:'Tiếp cận trẻ bệnh – Tam giác đánh giá nhi khoa (PAT)',b:['PAT là đánh giá nhanh "từ xa" trong 30–60 giây, chưa cần chạm vào trẻ, gồm 3 cạnh: vẻ ngoài – công thở – tuần hoàn da.','Vẻ ngoài: trương lực, tương tác, khả năng dỗ dành, ánh nhìn, lời nói/tiếng khóc.','Công thở: tiếng thở bất thường (khò khè, rít, rên), rút lõm lồng ngực, phập phồng cánh mũi, tư thế bất thường.','Tuần hoàn da: da tái, nổi vân tím, tím tái.','Sau PAT, tiếp tục đánh giá ABCDE và đo dấu hiệu sinh tồn; bất thường bất kỳ cạnh nào → báo bác sĩ.'],key:'Một trẻ "trông không ổn" cần được đánh giá ngay, dù chỉ số còn bình thường.'},
@@ -99,7 +99,7 @@ var T=[
 
 /* ===================== 3. CHĂM SÓC VẾT THƯƠNG ===================== */
 {id:'cham-soc-vet-thuong',title:'Chăm sóc vết thương',short:'Lành thương, đánh giá vết thương, thay băng vô khuẩn, phòng và phân độ loét do tì đè.',
- img:'https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=80',
+ img:'img/cn-cham-soc-vet-thuong.svg',
  objectives:['Mô tả các giai đoạn lành thương và yếu tố ảnh hưởng','Đánh giá và ghi chép vết thương có hệ thống (TIME)','Thực hiện thay băng đúng kỹ thuật vô khuẩn','Đánh giá nguy cơ, phân độ và phòng ngừa loét do tì đè','Phát hiện sớm nhiễm khuẩn vết mổ và tuân thủ kiểm soát nhiễm khuẩn'],
  sections:[
   {h:'Phân loại và quá trình lành thương',b:['Vết thương cấp (vết mổ, chấn thương) và vết thương mạn (loét tì đè, loét bàn chân đái tháo đường, loét do mạch máu).','4 giai đoạn lành thương: cầm máu → viêm → tăng sinh (mô hạt) → tái tạo/hoàn thiện sẹo.','Yếu tố làm chậm lành: suy dinh dưỡng, thiếu máu nuôi, đường huyết cao, nhiễm khuẩn, áp lực kéo dài, hút thuốc, một số thuốc (ví dụ corticoid).','Môi trường ẩm phù hợp giúp vết thương lành tốt hơn so với để khô.'],key:'Chăm sóc vết thương là chăm sóc cả người bệnh: dinh dưỡng, đường huyết, tưới máu.'},
@@ -133,7 +133,7 @@ var T=[
 
 /* ===================== 4. HÔ HẤP NHI ===================== */
 {id:'ho-hap-nhi',title:'Hô hấp nhi',short:'Đánh giá công thở, viêm phổi, viêm tiểu phế quản, hen và nhận biết suy hô hấp ở trẻ.',
- img:'https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=1000&q=80',
+ img:'img/cn-ho-hap-nhi.svg',
  objectives:['Đánh giá công thở và nhận biết thở nhanh, rút lõm lồng ngực','Chăm sóc trẻ viêm phổi cộng đồng theo Quyết định 101/QĐ-BYT','Chăm sóc nâng đỡ trẻ viêm tiểu phế quản','Hướng dẫn kỹ thuật dùng bình xịt định liều với buồng đệm cho trẻ hen','Nhận biết dấu hiệu suy hô hấp và báo động kịp thời'],
  sections:[
   {h:'Đánh giá công thở ở trẻ',b:['Đếm nhịp thở đủ 1 phút khi trẻ nằm yên; so với ngưỡng thở nhanh theo tuổi (dưới 2 tháng ≥ 60; 2–12 tháng ≥ 50; 1–5 tuổi ≥ 40; trên 5 tuổi ≥ 30 lần/phút).','Quan sát: rút lõm lồng ngực, co kéo hõm ức, phập phồng cánh mũi, thở rên, đầu gật gù theo nhịp thở.','Nghe tiếng thở bất thường: khò khè (thì thở ra), thở rít (thì hít vào).','Đo SpO₂ với đầu dò đúng cỡ; đánh giá màu da, ý thức, khả năng bú/ăn.'],key:'Rút lõm lồng ngực, thở rên, tím = dấu hiệu nặng cần báo ngay.'},
@@ -167,7 +167,7 @@ var T=[
 
 /* ===================== 5. TIÊU HÓA NHI ===================== */
 {id:'tieu-hoa-nhi',title:'Tiêu hóa nhi',short:'Tiêu chảy cấp, đánh giá mất nước, phác đồ A–B–C, ORS, kẽm và dinh dưỡng.',
- img:'https://images.unsplash.com/photo-1602002418082-a4443f6d1c2f?auto=format&fit=crop&w=1000&q=80',
+ img:'img/cn-tieu-hoa-nhi.svg',
  objectives:['Định nghĩa tiêu chảy cấp, tiêu chảy kéo dài, lỵ','Đánh giá và phân loại mức độ mất nước','Thực hiện và hướng dẫn phác đồ A, B, C theo Quyết định 4121/QĐ-BYT','Pha, cho uống ORS và bổ sung kẽm đúng cách','Hướng dẫn dinh dưỡng, vệ sinh và dấu hiệu cần đưa trẻ đến khám ngay'],
  sections:[
   {h:'Định nghĩa và phân loại',b:['Tiêu chảy: đi ngoài phân lỏng từ 3 lần trở lên trong 24 giờ.','Tiêu chảy cấp: kéo dài dưới 14 ngày; tiêu chảy kéo dài: từ 14 ngày trở lên.','Lỵ: phân có máu – cần được khám và điều trị kháng sinh theo chỉ định.','Phần lớn tiêu chảy cấp không cần kháng sinh; không dùng thuốc cầm tiêu chảy cho trẻ.'],key:'Nguy cơ lớn nhất của tiêu chảy là mất nước – đánh giá mất nước đầu tiên.'},
@@ -201,7 +201,7 @@ var T=[
 
 /* ===================== 6. VĂN BẢN & QUY ĐỊNH ĐIỀU DƯỠNG ===================== */
 {id:'van-ban-dieu-duong',title:'Thông tư & quy định điều dưỡng',short:'Luật Khám bệnh, chữa bệnh 2023, giấy phép hành nghề, hoạt động điều dưỡng, an toàn người bệnh và tra cứu hiệu lực văn bản.',
- img:'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80',
+ img:'img/cn-van-ban-dieu-duong.svg',
  objectives:['Nắm các điểm chính của Luật Khám bệnh, chữa bệnh 2023 liên quan đến điều dưỡng','Hiểu yêu cầu về giấy phép hành nghề, thực hành và cập nhật kiến thức y khoa liên tục','Áp dụng Thông tư 31/2021/TT-BYT về hoạt động điều dưỡng trong bệnh viện','Thực hiện báo cáo sự cố y khoa và kiểm soát nhiễm khuẩn theo quy định','Tra cứu, kiểm tra hiệu lực văn bản trên thuvienphapluat.vn và cổng chính thức'],
  sections:[
   {h:'Luật Khám bệnh, chữa bệnh 15/2023/QH15',b:['Có hiệu lực từ 01/01/2024, thay thế Luật năm 2009.','Điều dưỡng là một trong các chức danh chuyên môn phải có giấy phép hành nghề.','Người hành nghề có trách nhiệm cập nhật kiến thức y khoa liên tục; cơ sở khám bệnh, chữa bệnh phải tạo điều kiện cho việc này.','Lộ trình kiểm tra đánh giá năng lực hành nghề: người đề nghị cấp giấy phép chức danh điều dưỡng từ 01/01/2024 đến hết 31/12/2027 chưa phải kiểm tra; Hội đồng Y khoa Quốc gia kiểm tra năng lực đối với điều dưỡng từ 01/01/2028.'],key:'Giấy phép hành nghề + cập nhật kiến thức liên tục là nghĩa vụ của mỗi điều dưỡng.'},
