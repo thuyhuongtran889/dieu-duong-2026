@@ -47,6 +47,7 @@ var T=[
  ],
  cases:[{q:'Người bệnh nam 45 tuổi đang truyền kháng sinh thì ngứa, nổi mày đay toàn thân, khó thở, khò khè, HA 85/50 mmHg. Việc làm đầu tiên phù hợp nhất của điều dưỡng là gì?',o:['Ngừng truyền thuốc, gọi hỗ trợ và tiêm bắp adrenalin theo phác đồ phản vệ','Tiêm kháng histamin rồi theo dõi thêm 30 phút','Chỉ giảm tốc độ truyền và báo cáo cuối ca','Cho người bệnh ngồi dậy uống nước'],a:0,e:'Có biểu hiện hô hấp và tụt huyết áp → phản vệ nặng. Theo Thông tư 51/2017/TT-BYT: ngừng dị nguyên, gọi hỗ trợ, tiêm bắp adrenalin ngay; kháng histamin không thay thế adrenalin.'}],
  videos:[V('A5PnI4I-vd8','Hands-Only CPR – bản luyện tập','American Heart Association','Tiếng Anh – bật phụ đề tự động tiếng Việt'),V('28wlh_fR8m0','Cách dùng bút tiêm adrenalin tự động khi phản vệ','Skylark First Aid','Tiếng Anh'),V('IOvIIoisnEY','Cải thiện giao tiếp và bàn giao bằng SBAR','The Network','Tiếng Anh')],
+ videosVi:[V('9gIdO0Fprbc','Chẩn đoán và xử trí cấp cứu phản vệ','Bạch Mai Y học trực tuyến – BV Bạch Mai'),V('VcINdVmsPHY','Hướng dẫn hồi sức tim phổi cơ bản khi gặp sự cố (VTV9)','Bệnh viện Nam Sài Gòn'),V('3PEAAQ-6jdI','Hướng dẫn sơ cấp cứu ngưng tim ngưng phổi (CPR)','Tập đoàn Y khoa Hoàn Mỹ')],
  laws:['tt51','qd79','qd1493','luat15'],
  pubmed:'https://pubmed.ncbi.nlm.nih.gov/?term=cardiac%20arrest%20OR%20CPR%20OR%20anaphylaxis%20OR%20acute%20respiratory%20failure',
  quiz:[
@@ -80,6 +81,7 @@ var T=[
  ],
  cases:[{q:'Y lệnh paracetamol 15 mg/kg cho trẻ 12 kg. Thuốc dạng siro 120 mg/5 ml. Thể tích cần cho trẻ uống là bao nhiêu?',o:['3,75 ml','7,5 ml','15 ml','1,5 ml'],a:1,e:'Liều = 15 × 12 = 180 mg. 180 mg ÷ (120 mg/5 ml) = 7,5 ml. Dùng xi lanh uống chia vạch và kiểm tra lại phép tính.'}],
  videos:[V('ZV-ItIkvDXE','Tam giác đánh giá nhi khoa – cách nhanh nhất để đánh giá trẻ','Don’t Forget The Bubbles','Tiếng Anh'),V('Jxk7OhtcqaU','Giới thiệu tam giác đánh giá nhi khoa (PAT)','EMS1','Tiếng Anh'),V('6Y_bhirYroo','Dấu hiệu suy hô hấp ở trẻ em','TomHan','Tiếng Anh')],
+ videosVi:[V('kuRl03jEi6o','Khi nào cần đưa trẻ đi cấp cứu ngay? Những dấu hiệu quan trọng','Bệnh viện FV'),V('mLyqluGWRMg','Dấu hiệu bệnh nguy hiểm ở trẻ bố mẹ nên biết','Bệnh viện Đa khoa Tâm Anh'),V('rxmQagSLX-Q','Cách theo dõi nhịp thở ở trẻ bị viêm phổi','Bệnh viện Đa khoa Tâm Anh')],
  laws:['qd3312','qd101','qd5992','qd4487','tt43'],
  pubmed:'https://pubmed.ncbi.nlm.nih.gov/?term=pediatric%20nursing%20assessment%20OR%20pediatric%20medication%20safety',
  quiz:[
@@ -113,6 +115,7 @@ var T=[
  ],
  cases:[{q:'Người bệnh nằm lâu, vùng cùng cụt có mảng đỏ, da còn nguyên, ấn vào không trắng ra. Nhận định và xử trí phù hợp nhất?',o:['Loét tì đè độ 1: giảm áp lực vùng này, thay đổi tư thế theo kế hoạch, bảo vệ da, đánh giá Braden','Loét độ 3: cần cắt lọc ngay','Bình thường: xoa bóp mạnh vùng đỏ cho lưu thông máu','Loét độ 4: báo phẫu thuật'],a:0,e:'Da nguyên vẹn, đỏ không mất khi ấn là độ 1. Không xoa bóp vùng da đỏ; cần giảm áp lực và lập kế hoạch phòng ngừa.'}],
  videos:[V('0vRFW2bsKpM','Thay băng vết thương vô khuẩn – kỹ năng điều dưỡng','Level Up RN','Tiếng Anh'),V('UHfZL5W9FEc','Loét do tì đè: yếu tố nguy cơ, phòng ngừa và phân độ','Level Up RN','Tiếng Anh'),V('62Ams1tb48Q','Vệ sinh tay đúng kỹ thuật 6 bước WHO','ETHIOMEDFLIX','Tiếng Anh')],
+ videosVi:[V('t3sYy4iuX3M','Quy trình thay băng rửa vết thương sạch','Bệnh viện Sản Nhi Nghệ An'),V('ielq6gYI5YI','Chăm sóc loét tì đè ở người bệnh liệt giường','Bệnh viện Ung Bướu Hà Nội'),V('wOUucm26LFI','Thay băng vết thương hở: tưới rửa, chèn gạc','Điều Dưỡng FYR')],
  laws:['qd1530','qd3916','qd3671','tt16'],
  pubmed:'https://pubmed.ncbi.nlm.nih.gov/?term=wound%20care%20nursing%20OR%20pressure%20injury%20prevention',
  quiz:[
@@ -146,6 +149,7 @@ var T=[
  ],
  cases:[{q:'Trẻ 8 tháng, ho, sốt, nhịp thở đếm đủ 1 phút là 56 lần/phút, có rút lõm lồng ngực, SpO₂ 90%. Nhận định nào phù hợp nhất?',o:['Thở nhanh theo tuổi kèm rút lõm và SpO₂ thấp – nghi viêm phổi nặng, báo bác sĩ ngay và chuẩn bị oxy','Nhịp thở bình thường với trẻ 8 tháng','Chỉ cần hạ sốt rồi cho về','Chờ đến lần đo dấu hiệu sinh tồn tiếp theo'],a:0,e:'Trẻ 2–12 tháng: ≥ 50 lần/phút là thở nhanh. Kèm rút lõm lồng ngực và SpO₂ thấp → dấu hiệu nặng, cần xử trí ngay.'}],
  videos:[V('P2r-i8_M6rw','Chăm sóc điều dưỡng trẻ viêm tiểu phế quản','The Hospital for Sick Children (SickKids)','Tiếng Anh'),V('6Y_bhirYroo','Dấu hiệu suy hô hấp ở trẻ em','TomHan','Tiếng Anh'),V('Q6DciBzeWwM','Hút mũi cho trẻ nhũ nhi','Maternal & Child Health ECHO','Tiếng Anh')],
+ videosVi:[V('fXfjzfMMydE','Cách đếm nhịp thở và nhận biết dấu hiệu rút lõm ngực','Nhi khoa Sunshine'),V('QZWEXFxdvlU','Dấu hiệu viêm phổi nặng ở trẻ sơ sinh','Bệnh viện ĐKQT Vinmec'),V('bhZC5o2sZo0','Sử dụng bình xịt định liều trong điều trị hen cấp ở trẻ','Bệnh viện Sản Nhi Phú Thọ')],
  laws:['qd101','qd3312'],
  pubmed:'https://pubmed.ncbi.nlm.nih.gov/?term=bronchiolitis%20OR%20pediatric%20pneumonia%20OR%20childhood%20asthma%20nursing',
  quiz:[
@@ -179,6 +183,7 @@ var T=[
  ],
  cases:[{q:'Trẻ 10 kg tiêu chảy 2 ngày, vật vã, mắt trũng, uống háo hức, nếp véo da mất chậm. Xử trí phù hợp?',o:['Có mất nước – phác đồ B: ORS khoảng 750 ml trong 4 giờ, đánh giá lại sau 4 giờ','Không mất nước – cho về nhà ngay','Mất nước nặng – nhịn ăn hoàn toàn','Dùng thuốc cầm tiêu chảy'],a:0,e:'Có ≥ 2 dấu hiệu mất nước → phác đồ B: 75 ml/kg × 10 kg = 750 ml ORS trong 4 giờ, rồi đánh giá lại. Không dùng thuốc cầm tiêu chảy cho trẻ.'}],
  videos:[V('hWeQat-iRO0','Pha và cho uống dung dịch bù nước (ORS)','Global Health Media Project','Tiếng Anh – có phụ đề nhiều thứ tiếng'),V('URNNeH-H7nI','Kỹ thuật vệ sinh tay 7 bước (hoạt hình 3D)','Medcare Learning','Tiếng Anh')],
+ videosVi:[V('Xt57ej5pCIo','Hướng dẫn cách pha dung dịch Oresol','Khoa Dược – Bệnh viện Nhi Trung ương'),V('dfNP4WTFXKE','Cẩn trọng bệnh tiêu chảy cấp ở trẻ','Bệnh viện Đại học Y Dược TP.HCM'),V('ER3U5oKer6U','Tiêu chảy cấp ở trẻ em','Bệnh viện An Bình')],
  laws:['qd4121','qd3312','qd4487'],
  pubmed:'https://pubmed.ncbi.nlm.nih.gov/?term=pediatric%20acute%20gastroenteritis%20OR%20oral%20rehydration%20OR%20zinc%20diarrhea',
  quiz:[
@@ -212,6 +217,7 @@ var T=[
  ],
  cases:[{q:'Điều dưỡng phát hiện mình đã tiêm nhầm thuốc cho người bệnh, hiện người bệnh chưa có biểu hiện bất thường. Việc làm đúng là gì?',o:['Theo dõi sát người bệnh, báo ngay bác sĩ và điều dưỡng trưởng, báo cáo sự cố theo quy định','Không nói với ai vì người bệnh chưa có biểu hiện','Sửa lại hồ sơ cho khớp','Chờ đến cuối tháng tổng hợp báo cáo'],a:0,e:'An toàn người bệnh là ưu tiên: theo dõi, báo cáo ngay để xử trí kịp thời; báo cáo sự cố theo Thông tư 43/2018/TT-BYT để phòng ngừa lặp lại. Không được sửa hồ sơ.'}],
  videos:[V('IOvIIoisnEY','Cải thiện giao tiếp và bàn giao bằng SBAR','The Network','Tiếng Anh'),V('5MLt1G3nDMo','Cách bàn giao người bệnh theo SBAR','Nurse Zara','Tiếng Anh'),V('6ZwwO007IRw','Vệ sinh tay theo hướng dẫn WHO','Q world Medical Education','Tiếng Anh')],
+ videosVi:[V('Ypvka8MWfY0','Những điểm mới trong Luật Khám bệnh, chữa bệnh (sửa đổi) năm 2023','Trung tâm Truyền thông GDSK Trung ương – Bộ Y tế'),V('jXH3HDNR7JI','Quy định chi tiết thời gian thực hành để cấp giấy phép hành nghề','Báo Sức khỏe & Đời sống'),V('Cilkp3j218M','Hướng dẫn phòng ngừa sự cố y khoa (Thông tư 43/2018/TT-BYT)','Bệnh viện Đa khoa Quốc tế Hải Phòng')],
  laws:['luat15','nd96','tt32','tt31','tt02','qd1352','qd3474','tt43','tt16','tt51','qd3671'],
  pubmed:'https://pubmed.ncbi.nlm.nih.gov/?term=nursing%20regulation%20OR%20patient%20safety%20incident%20reporting%20nursing',
  quiz:[
