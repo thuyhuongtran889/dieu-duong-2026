@@ -50,7 +50,23 @@ root.querySelectorAll('.ls-case').forEach(function(box){var c=T.cases[+box.datas
   box.querySelectorAll('.option').forEach(function(x){x.disabled=true;var v=+x.dataset.j;if(v===c.a)x.classList.add('correct');else if(v===j)x.classList.add('wrong')});
   var ok=j===c.a;box.querySelector('.ls-fb').innerHTML='<div class="notice '+(ok?'success':'danger')+'"><b>'+(ok?'✓ Chính xác!':'✗ Chưa đúng. Đáp án: '+L(c.a)+'.')+'</b><br>'+esc(c.e)+'</div><button type="button" class="btn alt ls-retry">Làm lại tình huống</button>';
   box.querySelector('.ls-retry').onclick=function(){box.querySelectorAll('.option').forEach(function(x){x.disabled=false;x.classList.remove('correct','wrong')});box.querySelector('.ls-fb').innerHTML=''}})})});
-root.querySelectorAll('.ls-play').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(b.dataset.id)+'?autoplay=1&rel=0&cc_load_policy=1';f.title=b.getAttribute('aria-label');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.className='ls-frame';b.replaceWith(f)})});
+function bindPlay(scope){scope.querySelectorAll('.ls-play:not([data-b])').forEach(function(b){b.setAttribute('data-b','1');b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(b.dataset.id)+'?autoplay=1&rel=0&cc_load_policy=1';f.title=b.getAttribute('aria-label');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.className='ls-frame';b.replaceWith(f)})})}
+bindPlay(root);
+
+/* Cập nhật tự động hằng tuần (scripts/content_watch.py + apply_approvals.py):
+   - content-watch.json: video không còn xem được -> tự ẩn
+   - approved.json: video / văn bản mới đã được chủ kho duyệt -> tự hiển thị */
+function getJSON(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
+Promise.all([getJSON('../data/content-watch.json'),getJSON('../data/approved.json')]).then(function(res){var w=res[0]||{},a=res[1]||{};
+  (w.dead_videos||[]).forEach(function(id){root.querySelectorAll('.ls-play[data-id="'+id+'"]').forEach(function(b){var f=b.closest('.ls-video');if(f)f.remove()})});
+  var av=(a.videos||[]).filter(function(v){return v.topic===T.id&&(w.dead_videos||[]).indexOf(v.id)<0});
+  var al=(a.laws||[]).filter(function(l){return l.topic===T.id});
+  if(av.length){var sec=document.getElementById('video'),box=document.createElement('div');
+    box.innerHTML='<h3 class="ls-vh">Video mới cập nhật <span class="ls-new">MỚI</span></h3><div class="ls-videos">'+av.map(function(v){return vcard({id:v.id,title:v.title,by:v.by,note:'Duyệt '+v.approved_at.split('-').reverse().join('/')})}).join('')+'</div>';
+    var p=sec.querySelector('p');p.after(box);bindPlay(box)}
+  if(al.length){var ul=root.querySelector('.ls-laws');ul.insertAdjacentHTML('afterbegin',al.map(function(l){return '<li><span class="ls-new">MỚI</span> <a href="'+esc(l.url)+'" target="_blank" rel="noopener"><b>'+esc(l.doc||l.title)+'</b></a>'+(l.doc?' – '+esc(l.title):'')+' <span class="muted small">('+esc(l.by)+(l.date?' · '+esc(l.date.split('-').reverse().join('/')):'')+')</span>'+(l.tvpl?' · <a href="'+esc(l.tvpl)+'" target="_blank" rel="noopener">Tra cứu trên thuvienphapluat ↗</a>':'')+'</li>'}).join(''))}
+  if(w.updated_at){var vs=document.getElementById('video');vs.insertAdjacentHTML('beforeend','<p class="muted small">Tự kiểm tra video và tìm nội dung mới hằng tuần · lần gần nhất '+esc(new Date(w.updated_at).toLocaleDateString('vi-VN'))+'.</p>')}
+});
 
 fetch('../data/pubmed-latest.json').then(function(r){return r.json()}).then(function(d){var el=document.getElementById('lsPapers');
   var a=(d.items||[]).filter(function(x){return (x.topics||[]).indexOf(T.id)>=0}).slice(0,6);

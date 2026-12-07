@@ -1,0 +1,35 @@
+name: Apply approved content
+# Chạy khi chủ kho tích/bỏ tích trong issue "Cập nhật chờ duyệt"
+on:
+  issues:
+    types: [edited]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: content-data
+  cancel-in-progress: false
+jobs:
+  apply:
+    if: contains(github.event.issue.labels.*.name, 'cap-nhat-cho-duyet') && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Apply ticked items
+        run: python scripts/apply_approvals.py
+      - name: Commit approved list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dao-tao/cap-nhat/data/approved.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "content: apply approvals from issue #${{ github.event.issue.number }}"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+      - name: Rebuild GitHub Pages
+        continue-on-error: true
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
