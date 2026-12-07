@@ -99,7 +99,7 @@ const courses=[
 ];
 const app=document.getElementById('app');const params=new URLSearchParams(location.search);const page=params.get('page')||'home';const id=params.get('id');const course=courses.find(c=>c.id===id);
 // URL Web App của Google Apps Script (kết thúc bằng /exec). Điền một lần để MỌI điện thoại học viên đều gửi được kết quả.
-const DEFAULT_ENDPOINT='';
+const DEFAULT_ENDPOINT='https://script.google.com/macros/s/AKfycbzoDkKjxyrm2a2bBEFnaQqh6F1k1NhUWBFGgOFzXlBJJdAVVn9R4c_z6FxpuFS77gQn/exec';
 function getEndpoint(){return (localStorage.getItem('trainingEndpoint')||DEFAULT_ENDPOINT).trim()}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function jsonp(params,cb,fail){const ep=getEndpoint();if(!ep){fail&&fail('noendpoint');return}const name='__cb'+Date.now()+Math.floor(Math.random()*1e6);const sc=document.createElement('script');const done=()=>{delete window[name];sc.remove()};const t=setTimeout(()=>{done();fail&&fail('timeout')},15000);window[name]=d=>{clearTimeout(t);done();cb(d)};sc.onerror=()=>{clearTimeout(t);done();fail&&fail('error')};sc.src=ep+(ep.includes('?')?'&':'?')+new URLSearchParams(Object.assign({},params,{callback:name,v:Date.now()})).toString();document.body.appendChild(sc)}
