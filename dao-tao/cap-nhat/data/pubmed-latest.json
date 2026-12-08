@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:28:59+00:00",
+  "updated_at": "2026-12-08T02:31:07+00:00",
   "source": "PubMed E-utilities",
   "items": [
     {
@@ -14,25 +14,157 @@
       ]
     },
     {
-      "pmid": "43144561",
-      "title": "Artificial Intelligence for Study Retrieval and Selection in Evidence Synthesis: A Retrospective Comparative Case Study of a Published Human Workflow and a Single Agentic Execution.",
-      "abstract": "Agentic generative artificial intelligence has potential to support evidence synthesis, but its outputs require evaluation against transparent reference procedures. To retrospectively describe concordance between the included-study set of a published human-led scoping review and one archived execution of ChatGPT Thinking 5.0 (OpenAI) with Agent Mode enabled. This retrospective comparative case study used a published scoping review on quality of life in children, adolescents, and young adults with neurofibromatosis type 1 as a documentary reference. The human search was not rerun. The agent was executed once using a high-level protocol-derived prompt that specified the PCC elements, named sources, publication period, languages, broad descriptor concepts, and task stages, but did not reproduce the exact database-specific search strings or complete operational eligibility criteria. The published human workflow retrieved 4683 records and included eight studies. The agent output listed four studies. Across the 10 unique studies identified by either workflow, two were shared, six were human-reference only, and two were agent only. The agent therefore covered two of the eight studies (25%) in the published documentary reference set. The final response did not document stage-specific record counts, a deduplication trail, record-level screening or full-text decisions, or exclusion reasons; however, these audit-trail elements and critical appraisal were not explicitly requested as output deliverables. Direct access to the named databases could not be independently verified from the retained output. This single high-level-prompt execution showed low coverage of the published included-study set and did not provide a record-level auditable account in its final response. Because task specifications were not equivalent and agent-only records were not independently adjudicated as ineligible, the study does not estimate absolute retrieval completeness or establish the intrinsic comparative superiority of either workflow.",
-      "journal": "Journal of evaluation in clinical practice",
+      "pmid": "43147956",
+      "title": "Discontinuation of Renin-Angiotensin System Inhibitors and Clinical Outcomes: A Systematic Review and Meta-Analysis of Randomized Controlled Trial.",
+      "abstract": "Renin-angiotensin system inhibitors (RASi) are critical for cardiovascular diseases (CVD), but adverse effects sometimes lead to discontinuation, raising concerns about impacts on major outcomes. Although the observational studies have suggested continuation or restarting of RASi, the evidence from randomized controlled trials (RCTs) and systematic reviews based on RCTs are not sufficient. We performed a systematic review and meta-analysis including only RCTs. We searched MEDLINE, EMBASE, CENTRAL, ClinicalTrials.gov, and EU Clinical Trials Register for the full text review analysis. Primary outcomes included all-cause death and CVD events. Risk of bias was assessed using version 2 of the Cochrane Risk of bias tool (RoB2), and the certainty of evidence was evaluated using the Grading of Recommendations Assessment, Development, and Evaluation approach. Among the seven included RCTs (n = 928), three studies (n = 745) reported all-cause mortality and two studies (n = 697) reported CVD events. The meta-analysis did not show difference in all-cause mortality between intervention and control groups (RR 0.95, 95% CI: 0.54 to 1.65, I2 = 0%) and CVD events (RR 1.22, 95% CI: 1.00 to 1.50, I2 = 0%) between intervention and control groups. The certainty of evidence was rated as very low for both outcomes due to RoB, imprecision, and clinical heterogeneity. In this systematic review and meta-analysis, there might not be deference in the risk of all-cause mortality or CVD events following RASi discontinuation compared with continuation. The number of enrolled studies was limited, and the certainty of evidence was very low, thus our results should be interpreted carefully.",
+      "journal": "American journal of nephrology",
       "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144561/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147956/",
       "topics": [
         "nhi-khoa"
       ]
     },
     {
-      "pmid": "43144511",
-      "title": "Atrial fibrillation and flutter across aging Asia: burden, demographic drivers, COVID-era changes and projections to 2030.",
-      "abstract": "Population aging is increasing the need for atrial fibrillation and flutter (AF/AFL) care across Asia. We examined the scale, demographic drivers, and geographic distribution of this burden and its projected trajectory to 2030. We analyzed modeled Global Burden of Disease Study 2023 estimates for 48 Asian countries and territories during 2009-2023. The outcomes were incidence, prevalence, deaths and disability-adjusted life-years (DALYs). We assessed age-standardized trends with serial-correlation-robust intervals, sex differences, and demographic decomposition. The regional crude-rate projections were multiplied by a common United Nations population projection for each region. Exploratory discontinuities around 2020 were assessed in supplementary analyses. Incident cases increased from 1.56 million to 2.57 million, prevalent cases from 17.3 million to 29.2 million, deaths from 80,300 to 168,000, and DALYs from 2.48 million to 4.45 million. The changes in age structure accounted for 66.5% of incident-case growth and 70.0% of prevalent-case growth. East and South Asia had the largest absolute burdens. Female age-standardized prevalence rates were lower than male rates in all 48 locations, but female death rates were higher in 34. The revised 2030 scenario projects 3.2 million incident cases, 36.8 million prevalent cases, 234,000 deaths and 5.73 million DALYs. Asia's AF/AFL burden is expanding with population aging and substantial geographic heterogeneity. Preparedness should prioritize earlier detection, equitable anticoagulation and stroke prevention, and coordinated acute and continuing cardiovascular care. The estimated number of people living with AF/AFL across these Asian locations grew by approximately 11.8 million between 2009 and 2023. Population aging accounted for most of this increase. Projections to 2030 translate the rising burden into a near-term planning horizon for diagnosis, stroke-risk assessment, and continuing care. These are population estimates; they do not count emergency visits or specify how many patients will require hospital admission.",
-      "journal": "Internal and emergency medicine",
+      "pmid": "43147917",
+      "title": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces.",
+      "abstract": "This is the annual summary of the International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations; a comprehensive review was completed in 2025. This latest summary addresses the most recent published resuscitation evidence reviewed by International Liaison Committee on Resuscitation task forces, including Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid. Members from these 6 task forces assessed the certainty of the evidence using Grading of Recommendations Assessment, Development, and Evaluation criteria, and their statements include consensus treatment recommendations. Highlights from task force discussions and insights into how decisions regarding treatment recommendations were made are provided in the Justification and Evidence-to-Decision Framework Highlights sections. The task forces also listed priority knowledge gaps for further research.",
+      "journal": "Circulation",
       "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144511/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147917/",
       "topics": [
         "nhi-khoa"
+      ]
+    },
+    {
+      "pmid": "43147821",
+      "title": "National research priorities for maternal and newborn health in The Gambia: A stakeholder-led prioritisation exercise.",
+      "abstract": "Maternal and newborn mortality remain high in The Gambia, and the country remains off track to meet Sustainable Development Goal targets 3.1 and 3.2. As the National Reproductive, Maternal, Neonatal, Child and Adolescent Health (RMNCAH) Policy (2017-2026) approaches the end of its implementation period, a successor plan is being developed. We aimed to identify and rank national maternal and newborn health (MNH) research priorities to inform future RMNCAH planning and align research investment with national health system needs. We conducted a national, stakeholder-led MNH research prioritisation exercise in October 2023 using an adapted Child Health and Nutrition Research Initiative (CHNRI) method. Forty-one participants, including Ministry of Health policymakers and programme managers, clinicians, midwives, researchers, and development partners, took part in a two-day workshop. A starting set of 46 questions from the 2019 African Academy of Sciences (AAS) continental MNH prioritisation exercise and four questions from The Gambia's National Health Research Agenda was expanded through facilitated discussion to a final list of 61 questions, organised by MNH grand challenge area and CHNRI research domain. Participants independently scored each question against four weighted criteria, and national rankings were compared descriptively with continental and West African subregional rankings from the AAS exercise. Delivery-focused research accounted for 49 out of 61 priorities (80%), with many questions addressing better care during pregnancy and better postnatal care. The five highest-ranked priorities concerned management of obstetric emergencies before referral, retention and equitable distribution of the MNH workforce, neonatal resuscitation at peripheral facilities, maternal recognition of danger signs, and kangaroo mother care. Pre-transfer management of obstetric emergencies was the highest-ranked national priority but did not appear in either the AAS continental or West African subregional rankings. This first national MNH research priority-setting exercise in The Gambia identified a predominantly implementation- and health systems-focused research agenda and highlighted context-specific priorities that were less prominent in regional and continental exercises. The priorities provide a nationally defined evidence base to inform future RMNCAH planning, research investment, and partner alignment in The Gambia.",
+      "journal": "PLOS global public health",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147821/",
+      "topics": [
+        "nhi-khoa"
+      ]
+    },
+    {
+      "pmid": "43147815",
+      "title": "The role of non-physicians in heart failure management: A global scoping review.",
+      "abstract": "Heart failure (HF) is a leading cause of global morbidity and mortality. Non-physician led HF management strategies are recommended to address the rising demand for services and uneven access to care in rural and low-resource settings. This scoping review aims to map global evidence of non-physician providers who manage HF care, the types of strategies they employ, and the clinical and implementation outcomes assessed for persons living with Stages C and D HF. We searched 11 databases for all peer-reviewed studies published globally up to December 2025 where one or more non-physician providers led a HF management intervention. Full texts were examined to assess the geographic context, types of providers involved, intervention management strategies used, and outcomes measured. Four hundred and forty-four articles met the inclusion criteria. Eighty-nine percent (n = 394) were conducted in high-income countries, primarily in the United States (n = 188), with another 7.9% (n = 35) conducted in upper-middle-income countries, with just 1.6% (n = 7) and 1.8% (n = 8) conducted in lower-middle and low-income countries respectively. Less than one-quarter of studies reported participant rurality (21.2%, n = 94). Fifteen different types of providers were involved in more than 10 different HF management intervention strategies, with nurses being the most common provider type (52.5%, n = 233) followed by multidisciplinary teams (24.8%, n = 110). Over half of studies (53.8%, n = 239) used multiple intervention management strategies with patient education and clinical evaluation being the most frequent. Hospitalization/emergency visit outcomes and patient-reported outcomes were the most frequently measured in 66.0% of studies (n = 293) and 50.0% (n = 223), respectively. Many studies have examined non-physician led HF management, particularly in high-income settings. Given the rising HF burden and global shortages of physicians, there is an urgent need to strengthen the evidence base in rural and lower income settings to improve HF management and outcomes globally.",
+      "journal": "PloS one",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147815/",
+      "topics": [
+        "nhi-khoa"
+      ]
+    },
+    {
+      "pmid": "43147697",
+      "title": "Establishing an Equilibrium: A Descriptive Case Series Exploring the Experiences of Young Adults with High-Grade Glioma and Their Family Carers.",
+      "abstract": "Provision of supportive care to young adults (YAs) with high-grade gliomas (HGG) and their carers is challenging due to the disease's intersection with developmental milestones, an area underrepresented in adult-focused research. This study aimed to describe the support needs and the services used by YAs (aged 18-40 years) with HGG and their carers. A descriptive case series approach was used to explore the experiences of four YAs with HGG and their carers, enrolled in a nurse-led supportive care intervention (Care-IS). We analyzed nurses' notes and audio-recorded telephone transcripts using qualitative methods to explore post-diagnosis experiences and help-seeking in this population. All four YAs (median = 33.5 years) and carers experienced a range of physical, practical, emotional, and cognitive support needs that persisted on average for 6 months. Needs co-occurred, with an average of 15 support requirements identified at each timepoint. Most support needs related to physical and practical domains, accounting for 74% of all instances of support requirements. Nurses provided recommendations to a range of support services. Services for assistance with physical and practical difficulties were more readily accepted than services that support emotional well-being, which were declined in three out of four cases. YAs with HGG and their carers require ongoing multidisciplinary support, yet psychosocial care services were under-used. To improve engagement with psychosocial care, it may be beneficial to discuss the benefits of services in relation to the individual's personal circumstances and address barriers to engagement specific to the individual and family.",
+      "journal": "Journal of adolescent and young adult oncology",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147697/",
+      "topics": [
+        "nhi-khoa"
+      ]
+    },
+    {
+      "pmid": "43147652",
+      "title": "Guidelines for Rigor and Reproducibility in Human Placental Research: From Tissue Collection to Emerging Technologies.",
+      "abstract": "The human placenta is a transient yet highly complex organ essential for fetal development and maternal adaptation to pregnancy. Despite rapid advances in placental biology over the past decade, variability in tissue collection, processing, storage, and clinical data capture continues to limit reproducibility, cross-study comparisons, and collaborative potential. Concurrently, emerging technologies including human trophoblast stem cells, organoids, single-cell, spatial 'omics, advanced imaging, and microphysiological systems have transformed the field, creating an urgent need to update best practice recommendations established more than a decade ago. These guidelines bring together a diverse, interdisciplinary group of experts to synthesize current knowledge and establish consensus-driven recommendations for placental research. We outline best practices for placental and matched biospecimen collection, biobanking, clinical data integration, and model selection, while highlighting opportunities enabled by emerging experimental platforms. By promoting standardized, collaborative approaches and maximizing the use of this information-rich tissue, this work aims to accelerate discovery and enhance rigor and translational impact in placental research.",
+      "journal": "American journal of physiology. Cell physiology",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147652/",
+      "topics": [
+        "nhi-khoa"
+      ]
+    },
+    {
+      "pmid": "43147590",
+      "title": "2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Antiviral Treatment for Mild to Moderate COVID-19 in Infants, Children, and Adolescents.",
+      "abstract": "This article provides a focused update to the clinical practice guideline on the treatment and management of patients with COVID-19, developed by the Infectious Diseases Society of America. The guideline panel presents 8 new recommendations on the use of nirmatrelvir/ritonavir and remdesivir in pediatric patients with mild to moderate COVID-19. The recommendations are based on evidence derived from a systematic literature review and adhere to a standardized methodology for rating the certainty of evidence and strength of recommendation according to the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) approach.",
+      "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147590/",
+      "topics": [
+        "nhi-khoa"
+      ]
+    },
+    {
+      "pmid": "43147569",
+      "title": "Etiologies of Viral Respiratory Infections in Residents of US Skilled Nursing Facilities.",
+      "abstract": "Residents of skilled nursing facilities (SNFs) are at increased risk of severe illness and complications from viral respiratory tract infections (RTIs), but characterization of viral RTIs other than SARS-CoV-2 and influenza in SNFs is limited. Testing residents of SNFs with multipathogen respiratory panels (MRPs) can improve understanding of the etiology, clinical characteristics, and outcomes of RTI. To describe the etiology, clinical characteristics, and outcomes of suspected RTIs among residents of SNFs. In this cross-sectional study, RTI surveillance was implemented from February 2024 to May 2025 in up to 40 SNFs across 8 US states, with facility participation increasing over time. SNF residents with 1 or more new or worsening respiratory symptoms underwent nasal swab collection within 5 days from symptom onset. Nasal swabs were tested with MRPs capable of detecting 13 viruses and 2 bacteria. Demographic characteristics, respiratory symptoms, preexisting medical conditions, RTI treatments, and outcomes of 30-day hospitalization and death were obtained from SNF electronic medical records. The association was assessed between respiratory symptoms and RTI pathogen detection by calculating sensitivity, specificity, and the Youden J statistic (sensitivity + specificity - 1). Analyses were conducted at the suspected RTI episode level. The primary outcomes were RTI symptoms, treatment, 30-day hospitalization, and death, overall and by MRP test result. Among 1875 suspected RTI episodes in 1506 unique residents of SNFs (median [IQR] age at episode, 81.0 [73.0-87.0] years; 1252 episodes among female residents [67%]), a virus was detected in 980 episodes (52%). Respiratory symptoms showed poor accuracy for any pathogen detection (Youden J range, -0.1 to 0.2). For episodes in which a virus was detected, SARS-CoV-2 was the most common viral RTI (502 episodes [51%]) followed by rhinovirus or enterovirus (141 [14%]), influenza A virus (121 episodes [12%]), and human coronaviruses 229E, HKU1, NL63, or OC43 (108 episodes [11%]). Viruses other than SARS-CoV-2 or influenza were associated with 389 suspected RTIs (21%) and 48 hospitalizations (23%). SARS-CoV-2 accounted for the most hospitalizations (41 suspected RTI episodes [8%]), whereas the highest proportions of suspected RTIs resulting in hospitalization occurred from detected human metapneumovirus (10 of 54 episodes [19%]) and human parainfluenza viruses (9 of 38 episodes [24%]). Results of this cross-sectional study suggest that among residents with suspected RTIs who had a detectable viral infection, SARS-CoV-2 remained the predominant pathogen; however, viruses without routine testing and with limited preventives or therapeutics were associated with increased morbidity. These findings support continued efforts to improve prevention, surveillance, and treatment strategies for respiratory viral infections in SNFs.",
+      "journal": "JAMA internal medicine",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147569/",
+      "topics": [
+        "nhi-khoa"
+      ]
+    },
+    {
+      "pmid": "43147380",
+      "title": "Risk of major arrhythmic events in patients with non-type 1 Brugada ECG patterns: a systematic review and meta-analysis.",
+      "abstract": "The long-term arrhythmic risk associated with non-type 1 Brugada ECG patterns remains uncertain. We compared the risk of major arrhythmic events between patients with non-type 1 and type 1 patterns and explored whether symptom history and inducibility at electrophysiological study (EPS) were associated with events within the non-type 1 group. We searched PubMed, Scopus and CENTRAL from inception to March 2026 for cohort studies reporting arrhythmic outcomes in adults with non-type 1 Brugada ECG patterns and at least 12 months of follow-up. Outcomes included sudden cardiac death, ventricular fibrillation, sustained ventricular tachycardia, aborted cardiac arrest and appropriate implantable cardioverter-defibrillator (ICD) shocks. We assessed study quality using the Newcastle-Ottawa Scale and pooled risk ratios (RRs) with 95% confidence intervals using random-effects models. We examined sensitivity to sparse events using methods without continuity correction and explored incidence rates where person-time data were available. The review was registered in PROSPERO (CRD42025631306). Six cohorts included 314 patients with non-type 1 Brugada ECG patterns. Four cohorts contributed to the primary comparison, with major arrhythmic events in 6 of 221 patients with a non-type 1 pattern and 51 of 510 with any type 1 pattern (RR 0.55, 95% CI 0.24-1.26). The pooled RR was 0.47 (95% CI 0.20-1.09) versus spontaneous type 1 and 0.82 (95% CI 0.26-2.62) versus drug-induced type 1. Within the non-type 1 group, prior symptoms were associated with subsequent events (RR 6.85, 95% CI 1.24-37.94), although the estimate for syncope alone remained uncertain. The estimate for inducibility at electrophysiological study was also imprecise (RR 4.55, 95% CI 0.83-24.90). In one cohort, inducible patients more often received an ICD, and all events were detected through appropriate ICD shocks. Few events and wide confidence intervals leave the difference in long-term arrhythmic risk between patients with non-type 1 and type 1 Brugada ECG patterns uncertain. Variation in the use of high right precordial leads across cohorts may have led to misclassification of some type 1 patterns as non-type 1. Prior symptoms were associated with arrhythmic events in two cohorts that included survivors of ventricular fibrillation. The risk associated with syncope alone remains uncertain.",
+      "journal": "The Egyptian heart journal : (EHJ) : official bulletin of the Egyptian Society of Cardiology",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147380/",
+      "topics": [
+        "hoi-suc-cap-cuu"
+      ]
+    },
+    {
+      "pmid": "43146127",
+      "title": "Evidence-Based Nursing Practice for Intracranial Pressure Monitoring and Management in Older Adults with Hemorrhagic Stroke: Age-Related Challenges and Clinical Implications-A Narrative Review.",
+      "abstract": "Hemorrhagic stroke may cause cerebral edema, hydrocephalus, impaired cerebral perfusion, and intracranial hypertension, with particularly serious consequences in older adults. Evidence guiding intracranial pressure (ICP) monitoring and nursing management is nevertheless derived largely from mixed-age hemorrhagic stroke cohorts, traumatic brain injury, and heterogeneous neurocritical care populations. This structured narrative review examines the applicability and clinical translation of current evidence for adults aged 65 years or older, focusing on spontaneous intracerebral hemorrhage and aneurysmal subarachnoid hemorrhage. Cerebral atrophy may provide greater initial intracranial volume accommodation in some older adults, but it does not imply preserved neurological resilience. Age-related changes in intracranial compliance, cerebrovascular autoregulation, and systemic organ reserve further limit interpretation of isolated ICP and cerebral perfusion pressure values. Assessment should integrate measurement validity, pressure magnitude and trajectory, neurological and pupillary findings, neuroimaging, external ventricular drain function, systemic physiology, and response to intervention. Nursing priorities include individualized positioning, airway and ventilation management, safe external ventricular drain care, appropriate sedation and analgesia, surveillance during hyperosmolar therapy and perfusion support, and prevention of secondary physiological stressors. Frailty, cardiac and renal dysfunction, delirium, polypharmacy, and baseline function may modify treatment tolerance and outcome interpretation. Current evidence does not support a separate universal ICP threshold for older adults. Evidence-based nursing practice should therefore combine established neurocritical care principles with individualized evaluation of cerebral benefit, systemic harm, treatment burden, functional outcomes, and patient-centered goals.",
+      "journal": "Clinical interventions in aging",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146127/",
+      "topics": [
+        "cham-soc-vet-thuong"
+      ]
+    },
+    {
+      "pmid": "43145535",
+      "title": "Indocyanine Green Angiography in Lower-Limb Amputation: Systematic Review and Meta-Analysis of Outcomes and Perfusion-Healing Associations.",
+      "abstract": "Lower-limb amputation failure may reflect tissue-level perfusion deficits that are not apparent on conventional assessment. Indocyanine green angiography provides real-time assessment of microvascular perfusion. This systematic review and meta-analysis synthesised perfusion-healing associations and postoperative event rates in lower-limb amputations assessed with indocyanine green angiography. PubMed, Embase, and Scopus were searched from inception to September 2026, and the review followed Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 guidance. Eligible clinical studies evaluated perioperative indocyanine green angiography in lower-limb amputation. Perfusion-healing data were synthesised descriptively by imaging timing and amputation level, and random-effects models pooled major and overall re-amputation, revision surgery, wound-healing failure, and mortality. Ten studies (247 patients) were included. In four studies with extractable two-by-two data, the sensitivity of reduced fluorescence for adverse healing ranged from 46% to 100% and specificity from 62.5% to 100%. Pooled major re-amputation was 12.3% (95% confidence interval, 6.6%-22.0%), overall re-amputation 24.5% (13.1%-41.2%), revision surgery 13.5% (4.3%-35.2%), wound-healing failure 37.0% (23.2%-53.4%), and mortality 8.4% (2.2%-26.8%). Overall risk of bias was moderate to serious. Reduced indocyanine green angiography-derived perfusion was associated with adverse stump healing in most cohorts; however, evidence remains insufficient to establish incremental clinical benefit over standard assessment, and standardised thresholds and multicentre comparative studies are needed.",
+      "journal": "Wound repair and regeneration : official publication of the Wound Healing Society [and] the European Tissue Repair Society",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145535/",
+      "topics": [
+        "cham-soc-vet-thuong"
+      ]
+    },
+    {
+      "pmid": "43144857",
+      "title": "[Research advances on therapeutic strategies for physiological and psychological function recovery of burn patients].",
+      "abstract": "As a severe traumatic disease, burn injury causes dual impairments to patients both physiologically and psychologically. Many burn patients require rehabilitation due to long-term sequela. Traditional post-burn rehabilitation models, which are often constrained by factors including interdisciplinary barriers and limited resources, address either physiological or psychological function recovery separately, resulting in fragmented care, prolonged overall recovery periods, and unsatisfied outcomes of burn patients. To improve the current situation, this article provides a systematic review of the mechanisms underlying the development of psychological and physiological dysfunctions in burn patients and proposes an integrated rehabilitation strategy that covers all stages and the entire process comprehensively. Given current healthcare conditions in China, the implementation of this strategy still faces numerous challenges. In future, it is necessary to strengthen the development of multidisciplinary teams, integrate the application of artificial intelligence and telemedicine technologies, and optimize collaborative healthcare resources, thus promoting the comprehensive application of this integrated rehabilitation strategy in burn care.",
+      "journal": "Zhonghua shao shang yu chuang mian xiu fu za zhi",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144857/",
+      "topics": [
+        "cham-soc-vet-thuong"
+      ]
+    },
+    {
+      "pmid": "43144854",
+      "title": "[Analysis of factors influencing the recurrence of diabetic foot ulcers and construction of a Bayesian network model].",
+      "abstract": "Objective: To investigate the factors influencing the recurrence of diabetic foot ulcers (DFU), construct a Bayesian network model for predicting DFU recurrence, and analyze the interrelationships among these influencing factors as well as their impact on DFU recurrence. Methods: This study was a retrospective cohort study. From April 2016 to April 2020, 1 656 hospitalized DFU patients who met the inclusion criteria were admitted to the Diabetic Podiatry Department of Tianjin Medical University Chu Hsien-I Memorial Hospital, including 1 127 males and 529 females, aged 18-80 years. According to DFU recurrence status within 5 years after discharge, the patients were divided into recurrence group (552 cases) and non-recurrence group (1 104 cases). The following indicators were compared between the two groups of patients, including gender, duration of diabetes, retinopathy status, ulcer location, foot deformity, and history of foot amputation; the body mass index (BMI), systolic blood pressure, levels of D-dimer, fibrinogen, total cholesterol, and low-density lipoprotein (LDL) on the day of admission; the level of glycated hemoglobin (HbA1c) during hospitalization; the hypoglycemic regimen and use of aspirin and statins. A multivariate logistic regression model was used to identify independent risk factors for DFU recurrence. A restricted cubic spline model was applied to analyze the dose-response relationship between the level of HbA1c during hospitalization and DFU recurrence after adjusting covariates. A Bayesian network model for predicting DFU recurrence was established to analyze the interrelationships among these influencing factors as well as their impact on DFU recurrence. The receiver operating characteristic (ROC) curve was plotted to evaluate the predictive performance of the Bayesian network model for DFU recurrence. Results: There were statistically significant differences between the two groups of patients in gender, retinopathy status, ulcer location, foot deformity, history of foot amputation, hypoglycemic regimen, and use of aspirin and statins (with χ2 values of 5.87, 6.14, 24.97, 159.63, 4.03, 39.07, 26.60, and 4.69, respectively, P<0.05), as well as the duration of diabetes, and BMI, systolic blood pressure, and levels of D-dimer, fibrinogen, total cholesterol, and LDL on the day of admission, and level of HbA1c during hospitalization (with Z values of -7.20, -6.14, -5.57, -2.24, -9.09, -2.08, -7.74, and -11.32, respectively, P<0.05). Multivariate logistic regression analysis showed that the BMI, systolic blood pressure, levels of fibrinogen and LDL on the day of admission, level of HbA1c during hospitalization, duration of diabetes, ulcer location, foot deformity, hypoglycemic regimens of injecting insulin and oral hypoglycemic agents+injecting insulin, and use of aspirin were the independent risk factors for DFU recurrence (with ORs of 1.06, 1.01, 1.31, 1.47, 1.19, 1.04, 1.71, 6.59, 1.82, 1.60, and 1.85, respectively, 95%CIs of 1.03-1.10, 1.01-1.02, 1.21-1.43, 1.29-1.68, 1.13-1.26, 1.03-1.06, 1.26-2.31, 4.67-9.38, 1.19-2.80, 1.18-2.16, and 1.45-2.38, respectively, P<0.05). Restricted cubic spline model showed a non-linear dose-response relationship between the level of HbA1c ≥9.0% during hospitalization and DFU recurrence risk after adjusting covariates (χ2=15.01, P<0.05). The constructed Bayesian network model consisted of 10 nodes and 14 directed edges. The model demonstrated that the ulcer location, use of aspirin,",
+      "journal": "Zhonghua shao shang yu chuang mian xiu fu za zhi",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144854/",
+      "topics": [
+        "cham-soc-vet-thuong"
+      ]
+    },
+    {
+      "pmid": "43144584",
+      "title": "Best practice in preoperative and postoperative delirium assessment in patients with acute hip fracture: position paper from the Fragility Fracture Network.",
+      "abstract": "Delirium is a severe and common neuropsychiatric condition that affects at least 1 in 4 patients with acute hip fracture. Integration of standardised delirium assessment into hip fracture care pathways is essential for early detection and effective management to improve patient outcomes. However, delirium assessment in national guidelines and hip fracture registries is inconsistent. There is a lack of standardisation, with variation in recommended tools, timing and frequency of assessment. Founded in 2011, the Fragility Fracture Network (FFN) is a global multidisciplinary organisation that aims to improve the management and secondary prevention of fragility fractures, while also promoting the wider establishment of hip fracture registries. This position paper from the FFN outlines existing evidence to support delirium assessment as part of routine hip fracture care and provides key recommendations for healthcare providers, policymakers and researchers. These recommendations aim to enhance the quality and consistency of delirium assessment and ultimately improve outcomes globally for patients with hip fracture. To support implementation, this paper distinguishes general perioperative delirium guidance, hip fracture registry/audit data capture and hip fracture-specific clinical standards, and emphasises monitoring of both assessment completion and positive score rates.",
+      "journal": "Age and ageing",
+      "pubdate": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144584/",
+      "topics": [
+        "cham-soc-vet-thuong"
       ]
     },
     {
@@ -47,69 +179,14 @@
       ]
     },
     {
-      "pmid": "43144360",
-      "title": "The Impact of Family Health on Caregiver Activation in Family Primary Caregivers of Children with Congenital Heart Disease: The Mediating Roles of Self-Efficacy and Social Support.",
-      "abstract": "This study aimed to explore the relationship between family health and caregiver activation among primary caregivers of children with congenital heart disease (CHD), and to examine the parallel mediating effects of general self-efficacy and perceived social support in this relationship. A cross-sectional descriptive correlational design was adopted. A total of 300 primary family caregivers of children with CHD were recruited from a tertiary hospital in Yunnan Province, China. Participants completed the Family Health Scale-Short Form, Caregiver Patient Activation Measure, General Self-Efficacy Scale and Perceived Social Support Scale. Pearson correlation analysis, hierarchical multiple regression and bias-corrected bootstrap method with 5000 resamples were used to test the research hypotheses and mediating effects. The overall levels of caregiver activation, self-efficacy and social support among respondents were at a moderate level. Family health was positively correlated with caregiver activation, self-efficacy and social support (p < 0.01). After controlling for related variables, family health was not directly associated with caregiver activation (β = -0.011, p = 0.866) Furthermore, family health was positively associated with self-efficacy (β = 0.380, p < 0.001) and social support (β = 0.511, p < 0.001). Self-efficacy and social support served as significant parallel mediators in the association between family health and caregiver activation, jointly accounting for the total association between these two variables. Family health cannot directly improve caregiver activation for families of children with CHD, but plays an indirect role via self-efficacy and social support. Clinical practitioners should attach importance to family health status of caregivers, and implement family-centered, strength-based interventions to enhance caregivers' psychological resources and social support. The findings provide empirical evidence for optimizing family nursing practice and long-term home care for children with CHD.",
-      "journal": "Journal of multidisciplinary healthcare",
+      "pmid": "43142266",
+      "title": "Injection Therapies for Achilles Tendinopathy and Related Achilles Tendon Disorders: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+      "abstract": "Evidence on injection therapies for Achilles tendon disorders remains inconsistent. This systematic review evaluates and compares the efficacy of different injection therapies for Achilles tendon disorders. Randomised controlled trials of injection therapies in adults with Achilles tendinopathy, rupture, or paratenonitis were systematically reviewed. PubMed, Embase, Scopus, Web of Science, and the Cochrane Library were searched through November 10, 2025. We assessed the risk of bias using the RoB 2 tool. Random-effects meta-analyses were performed for short-term (≤ 1 month), mid-term (≤ 3 months), and long-term (> 3 months) outcomes. Thirty-two articles involving 1566 patients were included; 17 contributed to the meta-analyses. Most evaluated Achilles tendinopathy, whereas studies of rupture and paratenonitis were few and unsuitable for quantitative synthesis. For Achilles tendinopathy, therapeutic injections were associated with reduced pain versus placebo at mid-term follow-up (MD -1.06, 95% CI -2.01 to -0.10; p = 0.03; low certainty). PRP showed no significant differences in pain or function versus active or sham controls at any follow-up. At long-term follow-up, PRP was associated with reduced tendon thickness versus placebo, but not with active treatment. Polidocanol showed no significant reduction in pain (p = 0.13). Heterogeneity was substantial across meta-analyses (I2 > 80%), and the overall certainty of evidence ranged from low to very low. Therapeutic injections may reduce mid-term pain, but the responsible modality remains uncertain. PRP may reduce tendon thickness versus sham treatment at long-term follow-up; however, no significant benefits in pain or function were demonstrated. Given the low certainty and substantial heterogeneity, these findings should be interpreted cautiously.",
+      "journal": "Musculoskeletal care",
       "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144360/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142266/",
       "topics": [
-        "nhi-khoa"
-      ]
-    },
-    {
-      "pmid": "43144282",
-      "title": "Corrigendum to \"Cross-cultural adaptation and initial validation of the Arabic needs of hospitalized children questionnaire\" [International Journal of Nursing Studies Advances, Volume 11 (2026), 100634].",
-      "abstract": "[This corrects the article DOI: 10.1016/j.ijnsa.2026.100634.].",
-      "journal": "International journal of nursing studies advances",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144282/",
-      "topics": [
-        "nhi-khoa"
-      ]
-    },
-    {
-      "pmid": "43144281",
-      "title": "Healthy schools, healthy children: planet-friendly school meals as a strategy for Healthy Pacific Islands.",
-      "abstract": "",
-      "journal": "The Lancet regional health. Western Pacific",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144281/",
-      "topics": [
-        "nhi-khoa"
-      ]
-    },
-    {
-      "pmid": "43144223",
-      "title": "Navigating Crisis: A Qualitative Study on the Resilience Building of Chinese Nursing Homes During Crisis Periods.",
-      "abstract": "Nursing homes are highly vulnerable during crises, as the COVID-19 pandemic demonstrated. Organizational resilience-the capacity to anticipate, absorb, adapt to, and recover from crises-is therefore critical. Yet little is known about the strategies nursing homes adopt, how prior crisis experience shapes subsequent responses, or which contextual factors enable or constrain resilience. This study aims to explore the lived experiences of nursing home staff in anticipating, responding to, adapting to, and restoring services during crises. Specifically, it seeks to: (1) describe how nursing home staff experience and interpret their preparedness for crises and examine how this preparedness reflected and shaped organizational resilience .(2) understand how nursing home experience the process of responding to and adapting during crises (eg, the COVID-19 pandemic); and (3) analyze the factors that enabled or constrained nursing homes' preparedness, response, and adaptive capacities. We used descriptive phenomenological research to select 16 staff members of two nursing homes in Chongqing Municipality for semi-structured interviews through purposive sampling, and we organized and analyzed the interview data using Colaizzi's seven-step method. Organizational resilience is a core ability to cope with crises in today's changing, uncertain, complex, and ambiguous situations. In existing research, Organizational resilience is the ability of an organization to absorb, adapt to, and bounce back from adversity or crises, and to grow against the odds and achieve exceptional development in the aftermath of a crisis. However, the specific dimensions of organizational resilience in care homes have not been elucidated. In our research, three themes were identified: (1) Individual Competence, including professionalism and psychological coping. (2) Organizational Structure, which mainly includes material resources, risk awareness, organizational culture, infrastructure, management factors, human resources, adaptive capacity, and institutional safeguards. (3) Social Support, research has shown that a positive network of social relationships is more conducive to an organization's ability to survive and resume operations, including collaboration, coordination, and information and communication. Nursing homes can implement interventions across three key thematic areas to enhance their organizational resilience, thereby enabling them to respond swiftly and effectively to emergencies, strengthen their capacity to prevent, adapt to, respond to and recover from emergencies, and provide a higher quality of service. The organizational resilience of nursing homes is affected by multiple factors of individuals, organizations, society, and other subjects. Nursing homes can enhance organizational resilience by developing talent training programs, improving organizational resilience governance, and strengthening comprehensive social resilience to respond rapidly and effectively to public health emergencies and enhance prevention, adaptation, response, and recovery capabilities to provide higher-quality services.",
-      "journal": "Risk management and healthcare policy",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144223/",
-      "topics": [
-        "nhi-khoa"
-      ]
-    },
-    {
-      "pmid": "43144209",
-      "title": "Effects of Sensory Integration-Based Physical Activity Interventions on Motor Skills and Social Skills in Children with Autism Spectrum Disorder: A Systematic Review and Meta-Analysis.",
-      "abstract": "Children with autism spectrum disorder (ASD) commonly present with atypical sensory processing alongside delays in motor skills and social skills. Physical activity programs that deliberately embed sensory integration principles have been developed, but their effects have not previously been synthesized with methods that account for multiple correlated outcomes per study. To evaluate the effects of sensory integration-based physical activity (SIPA) interventions on motor skills and social skills in children with ASD. PubMed, Scopus, and Web of Science were searched in April 2026, and the search was updated on 18 November 2026, for controlled studies of SIPA interventions lasting at least 4 weeks in children with ASD aged 3 to 18 years reporting quantitative motor or social outcomes. Risk of bias was assessed with the RoB 2 and ROBINS-I tools. Meta-analyses used one combined effect size per study and domain (Hedges g), restricted maximum likelihood estimation with the Hartung-Knapp adjustment, robust variance estimation as a sensitivity analysis, and GRADE certainty ratings. Ten studies (406 children) were included. Five studies (158 children; 22 outcomes) contributed motor data. The pooled motor effect was large but extremely heterogeneous and imprecise (g = 4.56, 95% CI -1.86 to 10.97; I-squared = 96.7%); heterogeneity was almost entirely attributable to one trial with implausibly large standardized effects arising from very small control group dispersions. Excluding that trial, the pooled effect was g = 2.12 (95% CI 1.11 to 3.13; I-squared = 0%), and robust variance estimation across all 22 outcomes gave g = 3.20 (95% CI 0.00 to 6.39). All five contributing studies favored the intervention. Program durations ranged from 8 to 16 weeks; the minimum effective duration remains unknown. Three studies (137 children; 6 outcomes) contributed autism severity and behavioral data (g = 0.59, 95% CI -0.52 to 1.71; I-squared = 0%), and the only controlled direct social skills estimate showed no benefit. Certainty was very low for both domains. SIPA interventions were associated with large short-term motor skill gains across all contributing studies, but the pooled estimate is imprecise, certainty is very low, and durability is unknown. Evidence for social skills benefits is preliminary and derived mostly from proxy outcomes. Adequately powered randomized trials with standardized social outcome measures and follow-up are needed.",
-      "journal": "Neuropsychiatric disease and treatment",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144209/",
-      "topics": [
-        "nhi-khoa"
-      ]
-    },
-    {
-      "pmid": "43143993",
-      "title": "Giant coronary aneurysms and multiple thoraco-abdominal aortic aneurysms in a patient with familial thoracic aortic aneurysm and dissection: A novel MYLK-related variant.",
-      "abstract": "Giant coronary artery aneurysms (CAAs) are rare and may occur as isolated disorders or associated with aortic aneurysms (AAs). Thoracic and abdominal AAs are common pathologies, with acquired or hereditable etiologies. Familial thoracic aortic aneurysm and dissection (FTAAD) is a genetic cause of AAs. In very rare cases, FTAAD and giant CAAs may occur. A 39-years old male patient was admitted for acute congestive heart failure at the emergency department. In the past, the patient had undergone major cardiovascular surgeries for thoraco-abdominal aneurysms. Dilated cardiomyopathy with severe systolic dysfunction was found. Coronary angiography and multi-slice computed tomography angiography detected three giant CAAs (21 × 30 mm as maximum diameter). Genetic analysis revealed a heterozygous missense mutation of the MYLK gene (c.103T>C-p.Phe35Leu), associated with FTAAD. The severe left ventricular dysfunction and cardiac anatomical conditions were not permissive for revascularization surgery, and the patient was referred for cardiac transplantation. Concurrent giant CAAs and FTAAD represent a rare condition and suggest a poor prognosis. Early diagnosis together with a genetic stratification may allow prompt therapeutic interventions, improving the prognosis. Concurrent giant coronary artery aneurysms and familial thoracic aortic aneurysm and dissection represent a rare condition and suggest a poor prognosis. Genetic analysis should be performed when a young age, multiple aortic aneurysm sites, and suggestive family history could be compatible with hereditable causes of the disorders. Early diagnosis and genetic analysis may allow prompt therapeutic interventions to change long-term prognosis.",
-      "journal": "Journal of cardiology cases",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143993/",
-      "topics": [
-        "nhi-khoa"
+        "cham-soc-vet-thuong"
       ]
     },
     {
@@ -157,23 +234,12 @@
       ]
     },
     {
-      "pmid": "43135878",
-      "title": "Intraoperatively acquired pressure injury in pediatric abdominal surgery: status and influencing factors.",
-      "abstract": "Intraoperatively acquired pressure injury is a significant iatrogenic complication in pediatric surgery, yet its risk profile in children undergoing abdominal procedures remains inadequately characterized, and existing assessment tools lack procedure-specific validity. This study aimed to determine the incidence of intraoperatively acquired pressure injury, identify factors independently associated with this outcome, and develop a preliminary risk stratification model for pediatric abdominal surgery. A retrospective cohort study was conducted in 720 children aged 28 days to 14 years who underwent abdominal surgery from January 1, 2025, to May 30, 2026. Multivariate logistic regression and receiver operating characteristic curve analyses were performed to evaluate factors associated with intraoperatively acquired pressure injury and model performance. Seventeen candidate predictors were considered, and seven predictors were retained in the final multivariable model. Fifty outcome events occurred, corresponding to an events-per-variable ratio of approximately 7.1. Bootstrap internal validation with 500 resamples was performed, and optimism-corrected performance estimates were calculated. The overall incidence of intraoperatively acquired pressure injury was 6.9% (50/720). Multivariate analysis identified seven factors independently associated with intraoperatively acquired pressure injury: Braden Q score ≤16 (odds ratio 3.37), operation time ≥240 min (odds ratio 3.96), lowest intraoperative temperature <35.5 ℃ (odds ratio 2.68), special positioning (odds ratio 2.32), preoperative albumin <40 g/L (odds ratio 2.06), vasoactive drug use (odds ratio 2.55), and open surgery (odds ratio 1.68). The apparent model demonstrated good calibration (Hosmer-Lemeshow P=0.56) and discriminative ability (apparent area under the receiver operating characteristic curve 0.842; bootstrap optimism-corrected area under the receiver operating characteristic curve 0.818). The positive predictive value was 23.5%, and the negative predictive value was 97.9%; the high negative predictive value should be interpreted in the context of the low outcome prevalence and same-cohort evaluation. Risk stratification showed a graded increase in intraoperatively acquired pressure injury rates from 2.1% (0-1 factors) to 28.6% (≥4 factors) (P for trend <0.001). This risk stratification should be regarded as exploratory rather than as a validated clinical score. Intraoperatively acquired pressure injury in pediatric abdominal surgery is associated with a combined contribution of baseline vulnerability, intraoperative physiological derangements, and procedural factors. The proposed risk stratification model may help identify children who deserve particular attention, but external validation and prospective clinical impact assessment are required before clinical use. The proposed preventive strategies should be regarded as hypotheses for future prospective implementation studies.",
-      "journal": "Translational pediatrics",
+      "pmid": "43137844",
+      "title": "Lateral extra-articular procedures combined with anterior cruciate ligament reconstruction may improve graft healing quality but not clinical outcomes: a systematic review.",
+      "abstract": "The purpose of this study was to investigate the effects of lateral extraarticular procedures (LEAPs) combined with anterior cruciate ligament reconstruction (ACLR) on graft healing quality and clinical outcomes compared with isolated ACLR. We systematically searched databases for clinical studies comparing ACLR combined with LEAPs versus isolated ACLR reporting graft signal-to-noise quotient (SNQ) or clinical outcomes. Data on SNQ, Lysholm, International Knee Documentation Committee (IKDC), and Tegner scores; Howell and Ge classifications; and complications were extracted. Methodological quality and results were analyzed descriptively. Nine studies (one level II, eight level III) were included. SNQ outcomes varied by follow-up duration and LEAP type. Nine studies assessed graft maturation using the SNQ at 6-24 months postoperatively. Most demonstrated significantly lower SNQ values following ACLR combined with LEAPs compared with isolated ACLR, whereas others reported no significant between-group differences, reflecting heterogeneity in reference standards, graft sources, and measurement protocols. Regarding bone tunnel changes, one study showed lower femoral but higher tibial tunnel widening in the combined group, whereas another found comparable tibial tunnel widening. Postoperative Lysholm, IKDC, and Tegner scores were comparable, as were Howell and Ge classifications. Return-to-sports rates and complications did not differ significantly. ACLR combined with LEAPs may confer potential benefits in graft healing quality, but available evidence is limited by nonrandomized study designs and substantial heterogeneity. No significant differences in clinical functional scores were observed, and long-term benefits await validation through high-quality randomized controlled trials. PROSPERO 2026 CRD420261309163. Level III, systematic review of II and III studies.",
+      "journal": "Journal of orthopaedics and traumatology : official journal of the Italian Society of Orthopaedics and Traumatology",
       "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135878/",
-      "topics": [
-        "cham-soc-vet-thuong"
-      ]
-    },
-    {
-      "pmid": "43135568",
-      "title": "Psychological Treatments and Results in the Recovery After the Rupture of the Anterior Cruciate Ligament in Sports.",
-      "abstract": "Anterior cruciate ligament (ACL) rupture is a major sports injury with consequences that extend beyond the restoration of knee stability and strength. Athletes may achieve satisfactory physical rehabilitation yet remain unable or unwilling to return to sport because of the fear of reinjury, kinesiophobia, reduced self-efficacy, altered athletic identity, depressive symptoms, unrealistic expectations, or social pressure. This narrative review examines psychological determinants of recovery after anterior cruciate ligament rupture, methods used to assess psychological readiness, and interventions that can be incorporated into rehabilitation. The Anterior Cruciate Ligament-Return to Sport after Injury (ACL-RSI) scale, measures of kinesiophobia, and self-efficacy instruments provide clinically useful information that is not captured by strength or functional testing alone. Interventions described in the literature include realistic education and expectation setting, graded rehabilitation goals, imagery, cognitive-behavioral strategies, pain education, relaxation techniques, and structured communication within the rehabilitation team. Recent systematic-review evidence also links poor psychological readiness with delayed return to sport, altered biomechanics, and possibly subsequent injury while emphasizing that intervention studies remain comparatively limited and heterogeneous. Psychological assessment should therefore be integrated longitudinally with physical rehabilitation rather than reserved for athletes who have already failed to return to sport. Individualized treatment is most appropriate when fear, low confidence, catastrophizing, or poor readiness persists despite satisfactory physical progress.",
-      "journal": "Cureus",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135568/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137844/",
       "topics": [
         "cham-soc-vet-thuong"
       ]
@@ -208,8 +274,7 @@
       "pubdate": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43135306/",
       "topics": [
-        "hoi-suc-cap-cuu",
-        "cham-soc-vet-thuong"
+        "hoi-suc-cap-cuu"
       ]
     },
     {
@@ -221,50 +286,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134947/",
       "topics": [
         "ho-hap-nhi"
-      ]
-    },
-    {
-      "pmid": "43134047",
-      "title": "Core Competencies and Challenges in Advancing Wound Care Nursing Expertise: A Qualitative Study.",
-      "abstract": "The increasing demand for wound care services in developed countries has led to a growing need for wound care specialists. However, the contributions of wound care nurses remain underappreciated, as do the challenges they encounter in their professional advancement. The aim of this study was to identify the core competencies required for wound care nursing specialization and to explore the challenges registered nurses (RNs) enrolled in a formal wound care specialization program experience in developing, utilizing, and advancing wound care expertise within the Finnish healthcare system. A qualitative content analysis was employed of the open-ended survey questions via an inductive approach with 15 RNs enrolled in a formal wound care specialization program. The study adhered to the consolidated criteria for reporting qualitative research (COREQ) in its reporting. The challenges encountered by RNs enrolled in a wound care specialization program were related to workload and resource limitations, training and skill development, professional growth and role development, and the enhancement of patient-centered wound care. Registered nurses who have invested in professional development should have their skills effectively utilized by organizations, receive appropriate compensation, and be given adequate resources to deliver high-quality wound care to patients within the organization.",
-      "journal": "Nursing & health sciences",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43134047/",
-      "topics": [
-        "cham-soc-vet-thuong"
-      ]
-    },
-    {
-      "pmid": "43133449",
-      "title": "Guideline awareness and knowledge in the emergency management of traumatic dental injuries: a multicenter cross-sectional study.",
-      "abstract": "The prognosis of traumatic dental injuries (TDIs) is highly time-dependent, and emergency departments are often the first point of care. Despite the availability of International Association of Dental Traumatology (IADT) guidelines and validated standardized documentation tools, emergency physicians' knowledge of and awareness of these recommendations remain unclear. This multicenter study therefore aimed to assess emergency physicians' knowledge, self-perceived competence, self-reported clinical approaches, and awareness of standardized documentation in the management of traumatic dental injuries. The study also sought to evaluate physicians' self-reported approaches and to identify physicians' preferred approaches for future training and education. This cross-sectional study was conducted between November and December 2025 among physicians working in the emergency departments of 10 hospitals in İzmir, Türkiye (2 university hospitals, 3 training and research hospitals, and 5 state hospitals). Data were collected using a structured questionnaire developed in accordance with the IADT recommendations and the national clinical protocol of the Turkish Ministry of Health, covering demographic characteristics, self-perceived competence, eight items assessing TDI management knowledge and guideline-related awareness and preferred educational methods. Group comparisons were performed using the Kruskal-Wallis test, the Mann-Whitney U test, or one-way ANOVA, as appropriate. Multivariable linear regression was used to identify factors independently associated with the guideline-related knowledge and awareness score. Reporting followed the STROBE guidelines. A total of 145 physicians participated (52.1% emergency medicine residents, 22.2% specialists, 25.7% general practitioners). Participants reported inadequate theoretical knowledge (66.2%), lack of practical skills (46.2%), and low awareness of validated standardized dental trauma documentation tools: 77.2% were unaware of any such system, and only 2.8% reported occasional use. Pronounced knowledge gaps were observed in avulsion management, intrusion injuries, and the use of structured documentation. Guideline-related knowledge and awareness scores differed significantly by professional status (p = 0.009) and institution type (p = 0.042), but not by years of experience. In multivariable analysis, specialist status remained an independent predictor of higher knowledge (adjusted β = 1.11; 95% CI, 0.36-1.85), whereas the association with institution type was attenuated. Hands-on workshops and emergency department decision-making protocols were the most preferred educational strategies. A persistent gap in guideline awareness and self-reported knowledge exists in the emergency management of TDIs, characterized by limited theoretical knowledge, low self-perceived competence, and minimal awareness of validated documentation tools, despite the international and national publication of evidence-based recommendations. Targeted implementation strategies including hands-on training, structured emergency department decision-making pathways, and the active integration of validated documentation systems into routine workflows may help support more consistent guideline-informed management of dental trauma.",
-      "journal": "BMC oral health",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133449/",
-      "topics": [
-        "cham-soc-vet-thuong"
-      ]
-    },
-    {
-      "pmid": "43133333",
-      "title": "Assessing the impact of a targeted funding programme on nursing research capacity and clinical practice: a multiple case study in Catalonia.",
-      "abstract": "Nursing research is a key driver for healthcare quality, yet clinical nurses often face persistent structural barriers to research engagement, including limited time and institutional support. This study evaluates the outcomes and impacts of a targeted funding programme in Catalonia designed to alleviate these barriers by providing protected research time and enabling clinically embedded nurses to lead research projects aligned with practice needs. A multiple case study approach was employed, combining a descriptive analysis of 127 funded projects with a qualitative analysis of 30 impact case studies. Project-level outcomes were systematically identified and classified using the Canadian Academy of Health Sciences (CAHS) framework. To explore structural patterns of outcome distribution, cross-classification matrices were used to explore the relationship between research approaches, healthcare settings, and the distribution of identified outcomes. The programme supported 107 nurses and enabled 1,541 months of protected research time. Across 30 cases, 62 outcomes were identified spanning multiple CAHS domains, including advancing knowledge, informing decision-making and capacity building. Outcomes included new clinical protocols, diagnostic tools and organisational changes in care pathways. Cross-classification analysis revealed that outcome configurations varied according to research scope and institutional setting. The programme was also associated with a notable growth in nursing research capacity and leadership. Beyond individual academic progression, participants established new interdisciplinary networks and assumed leadership roles in subsequent research lines. Research activity extended beyond tertiary hospitals, with 58% of projects conducted in non-tertiary settings and reported outcomes across multiple domains in primary and regional care settings. Furthermore, projects also addressed health conditions traditionally underfunded in biomedical programmes, such as wound care, frailty, and mental health. The programme contributed to advancing nursing knowledge and strengthening research capacity. The findings are consistent with the proposition that embedded professionals, where knowledge producers and users are the exact same individuals, may facilitate the translation of evidence into practice. Furthermore, the combination of programme-level analysis with impact case studies and cross-classification of outcomes provided new insights into how institutional proximity to care delivery may shape research impact pathways. Targeted funding schemes providing protected research time for clinical professionals may represent a promising strategy to integrate nursing research within healthcare systems and enhance evidence-based practice.",
-      "journal": "BMC nursing",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133333/",
-      "topics": [
-        "cham-soc-vet-thuong"
-      ]
-    },
-    {
-      "pmid": "43132658",
-      "title": "When Pain is Not Priority: Reforming Trauma Care for Patients With Dementia.",
-      "abstract": "Individuals living with dementia are at heightened risk for untreated, undertreated, or unidentified pain due to communication barriers that complicate assessment. This is particularly true in acute trauma settings where there is limited knowledge of baseline pain behaviors. This case describes an older adult couple who sustained severe injuries in the same traumatic vehicular accident but received markedly different pain management based on cognitive status. The case highlights systemic gaps in pain recognition, ethical concerns related to inequitable treatment, and the misinterpretation of pain-related behaviors as agitation. It calls for meaningful changes in trauma care protocols to ensure equitable, evidence-based pain assessment and management consistent with current clinical guidelines for patients who are unable to adequately self-report pain.",
-      "journal": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132658/",
-      "topics": [
-        "cham-soc-vet-thuong"
       ]
     },
     {
@@ -353,17 +374,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126871/",
       "topics": [
         "ho-hap-nhi"
-      ]
-    },
-    {
-      "pmid": "43125917",
-      "title": "2026 guideline updates for acute pulmonary embolism.",
-      "abstract": "Acute pulmonary embolism (PE) is a common condition evaluated and managed in the emergency department setting with a broad spectrum of disease severity, ranging from asymptomatic to lethal. In 2026, the American Heart Association and American College of Cardiology published the first dedicated joint guidelines on acute PE. This guideline provides recommendations concerning evaluation and management, risk stratification, laboratory testing and imaging, and management. These guidelines incorporate the age-adjusted D dimer and YEARS algorithm and a new classification system for acute PE: category A (subclinical), category B (symptomatic but low clinical severity score), category C (symptomatic with elevated severity score), category D (incipient cardiopulmonary failure), and category E (cardiopulmonary failure). Among patients with high clinical severity scores (C/D), the guidelines also recommend laboratory testing with troponin, BNP, and lactate and the use of PE response teams to guide choices of interventions. Treatment includes low-molecular-weight heparin for the majority of patients who require parenteral anticoagulation rather than unfractionated heparin. Direct oral anticoagulants are recommended for most patients who are appropriate for discharge. For those requiring hemodynamic support, vasopressors such as norepinephrine should be used, and systemic thrombolysis is reasonable (Class 2a update per guideline alignment when surgical or mechanical circulatory support is unavailable or contraindicated). Sedation and mechanical ventilation should be avoided for patients with right ventricular dysfunction unless clinically necessary. Following discharge, patients should follow up within the first week of discharge for further education, address any barriers to anticoagulation, evaluate treatment adherence, and detect bleeding complications.",
-      "journal": "The American journal of emergency medicine",
-      "pubdate": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43125917/",
-      "topics": [
-        "hoi-suc-cap-cuu"
       ]
     },
     {
